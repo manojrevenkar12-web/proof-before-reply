@@ -29,7 +29,7 @@ describe("dashboard", () => {
     render(<App />);
     fireEvent.click(await screen.findByRole("radio", { name: "A real defect" }));
     expect(await screen.findByText(/LW-900 in Lohnwerk 2027.1/)).toBeTruthy();
-    expect(screen.getAllByText("Wrong reply sent").length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/^(Right outcome|Wrong reply sent)$/).length).toBe(2);
   });
 
   it("says what to run when there are no results, and offers a retry on errors", async () => {

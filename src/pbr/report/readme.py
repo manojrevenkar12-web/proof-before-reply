@@ -102,7 +102,7 @@ def render(root: Path) -> None:
         "staff_l": f"{L['staff_min']:.2f}", "staff_p": f"{P['staff_min']:.1f}", "staff_cut": pct(X["staff_cut_vs_people"]),
         "staff_hours_saved": f"{P['staff_hours'] - L['staff_hours']:,.0f}",
         "cost_l": eur(L["cost"]["total"]), "cost_p": eur(P["cost"]["total"]), "cost_cut": pct(X["cost_cut_vs_people"]),
-        "auto": pct(L["auto_share"]), "h1": pct(L["within_1h"]), "handoffs": L["handoffs"], "ho_nr": D["platform_no_repair"]["handoffs"],
+        "auto": pct(L["auto_share"]), "h1": pct(L["within_1h"]), "handoffs": L["handoffs"], "ho_nr": D["platform_no_repair"]["handoffs"], "w_nrep": D["platform_no_repair"]["wrong_sent"],
         "repaired": L["repaired"], "agent_wrong": L["wrong_by_agent"], "cache": pct(L["cached_share"]), "model_l": f"€{L['model_eur']:.4f}",
         "saving": f"€{X['saving_ungated_model_eur']:.4f}", "extra_wrong": X["extra_wrong_ungated_model"], "gate_acc": X["gate_accepted"], "gate_n": X["gate_task_types"],
         "c2_l": pct(L["client2_first4_auto"]), "c2_sh": pct(D["platform_with_shadow"]["client2_first4_auto"]), "shadow_min": f"{X['shadow_extra_staff_min']:.2f}",

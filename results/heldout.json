@@ -1,0 +1,5487 @@
+{
+ "derived": {
+  "cost_cut_vs_people": 0.8070849469458533,
+  "extra_wrong_ungated_model": 26,
+  "gate_accepted": 0,
+  "gate_task_types": 24,
+  "handoff_ratio_without_repair": 5.3478260869565215,
+  "saving_ungated_model_eur": 0.00390022207317073,
+  "shadow_extra_staff_min": 1.9934146341463412,
+  "staff_cut_vs_people": 0.992233393583371,
+  "wrong_ratio_without_proof": 4.371428571428571,
+  "wrong_ratio_without_records": 5.3428571428571425
+ },
+ "designs": {
+  "people_only": {
+   "auto_share": 0.0,
+   "cached_share": 0.0,
+   "client2_first4_auto": 0.0,
+   "client2_first4_wrong": 9,
+   "correct": 0.9658536585365853,
+   "cost": {
+    "model": 0.0,
+    "staff": 8.636097560975609,
+    "total": 12.166585365853656,
+    "wrong": 3.5304878048780486
+   },
+   "handoffs": 0,
+   "model_eur": 0.0,
+   "paths": {
+    "person": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 295.06666666666666,
+   "staff_min": 10.795121951219512,
+   "tickets": 1640,
+   "within_1h": 0.0,
+   "wrong_by_agent": 0,
+   "wrong_legal": 27,
+   "wrong_sent": 56
+  },
+  "platform": {
+   "auto_share": 0.9859756097560975,
+   "cached_share": 0.44570393892585897,
+   "client2_first4_auto": 0.9857142857142858,
+   "client2_first4_wrong": 1,
+   "correct": 0.9786585365853658,
+   "cost": {
+    "model": 0.011751607682926829,
+    "staff": 0.06707317073170732,
+    "total": 2.347117461341463,
+    "wrong": 2.268292682926829
+   },
+   "handoffs": 23,
+   "model_eur": 0.011751607682926829,
+   "paths": {
+    "agent": 0.9859756097560975,
+    "handoff": 0.01402439024390244
+   },
+   "proof_caught": 123,
+   "repaired": 100,
+   "shadow": 0,
+   "staff_hours": 2.2916666666666665,
+   "staff_min": 0.08384146341463417,
+   "tickets": 1640,
+   "within_1h": 0.9859756097560975,
+   "wrong_by_agent": 35,
+   "wrong_legal": 18,
+   "wrong_sent": 35
+  },
+  "platform_no_model_gate": {
+   "auto_share": 0.9780487804878049,
+   "cached_share": 0.4517455241129426,
+   "client2_first4_auto": 0.9821428571428571,
+   "client2_first4_wrong": 4,
+   "correct": 0.9628048780487805,
+   "cost": {
+    "model": 0.007851385609756099,
+    "staff": 0.10839024390243902,
+    "total": 3.8845343124390244,
+    "wrong": 3.768292682926829
+   },
+   "handoffs": 36,
+   "model_eur": 0.007851385609756099,
+   "paths": {
+    "agent": 0.9780487804878049,
+    "handoff": 0.02195121951219512
+   },
+   "proof_caught": 152,
+   "repaired": 116,
+   "shadow": 0,
+   "staff_hours": 3.7033333333333336,
+   "staff_min": 0.1354878048780488,
+   "tickets": 1640,
+   "within_1h": 0.9780487804878049,
+   "wrong_by_agent": 60,
+   "wrong_legal": 28,
+   "wrong_sent": 61
+  },
+  "platform_no_proof": {
+   "auto_share": 1.0,
+   "cached_share": 0.4484411994797596,
+   "client2_first4_auto": 1.0,
+   "client2_first4_wrong": 25,
+   "correct": 0.9067073170731708,
+   "cost": {
+    "model": 0.011258002500000001,
+    "staff": 0.0,
+    "total": 8.572233612256097,
+    "wrong": 8.560975609756097
+   },
+   "handoffs": 0,
+   "model_eur": 0.011258002500000001,
+   "paths": {
+    "agent": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 0.0,
+   "staff_min": 0.0,
+   "tickets": 1640,
+   "within_1h": 1.0,
+   "wrong_by_agent": 153,
+   "wrong_legal": 54,
+   "wrong_sent": 153
+  },
+  "platform_no_records": {
+   "auto_share": 0.9878048780487805,
+   "cached_share": 0.45482599743493624,
+   "client2_first4_auto": 0.9892857142857143,
+   "client2_first4_wrong": 58,
+   "correct": 0.8859756097560976,
+   "cost": {
+    "model": 0.011567105853658537,
+    "staff": 0.058756097560975606,
+    "total": 16.021542715609755,
+    "wrong": 15.951219512195122
+   },
+   "handoffs": 20,
+   "model_eur": 0.011567105853658537,
+   "paths": {
+    "agent": 0.9878048780487805,
+    "handoff": 0.012195121951219513
+   },
+   "proof_caught": 109,
+   "repaired": 89,
+   "shadow": 0,
+   "staff_hours": 2.0075,
+   "staff_min": 0.07344512195121951,
+   "tickets": 1640,
+   "within_1h": 0.9878048780487805,
+   "wrong_by_agent": 187,
+   "wrong_legal": 166,
+   "wrong_sent": 187
+  },
+  "platform_no_repair": {
+   "auto_share": 0.925,
+   "cached_share": 0.4484411994797596,
+   "client2_first4_auto": 0.9142857142857143,
+   "client2_first4_wrong": 2,
+   "correct": 0.9804878048780488,
+   "cost": {
+    "model": 0.011258002500000001,
+    "staff": 0.4319512195121951,
+    "total": 2.601745807378049,
+    "wrong": 2.158536585365854
+   },
+   "handoffs": 123,
+   "model_eur": 0.011258002500000001,
+   "paths": {
+    "agent": 0.925,
+    "handoff": 0.075
+   },
+   "proof_caught": 123,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 14.758333333333333,
+   "staff_min": 0.5399390243902439,
+   "tickets": 1640,
+   "within_1h": 0.925,
+   "wrong_by_agent": 30,
+   "wrong_legal": 18,
+   "wrong_sent": 32
+  },
+  "platform_with_shadow": {
+   "auto_share": 0.6615853658536586,
+   "cached_share": 0.44570393892585897,
+   "client2_first4_auto": 0.41785714285714287,
+   "client2_first4_wrong": 7,
+   "correct": 0.9780487804878049,
+   "cost": {
+    "model": 0.011751607682926829,
+    "staff": 1.6618048780487804,
+    "total": 3.8686784369512197,
+    "wrong": 2.1951219512195124
+   },
+   "handoffs": 12,
+   "model_eur": 0.011751607682926829,
+   "paths": {
+    "agent": 0.6615853658536586,
+    "handoff": 0.007317073170731708,
+    "shadow": 0.3310975609756098
+   },
+   "proof_caught": 123,
+   "repaired": 50,
+   "shadow": 543,
+   "staff_hours": 56.778333333333336,
+   "staff_min": 2.0772560975609755,
+   "tickets": 1640,
+   "within_1h": 0.6615853658536586,
+   "wrong_by_agent": 20,
+   "wrong_legal": 16,
+   "wrong_sent": 36
+  },
+  "rag_bot": {
+   "auto_share": 1.0,
+   "cached_share": 0.0,
+   "client2_first4_auto": 1.0,
+   "client2_first4_wrong": 182,
+   "correct": 0.34512195121951217,
+   "cost": {
+    "model": 0.01359083048780488,
+    "staff": 0.0,
+    "total": 75.25139570853658,
+    "wrong": 75.23780487804878
+   },
+   "handoffs": 0,
+   "model_eur": 0.01359083048780488,
+   "paths": {
+    "agent": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 0.0,
+   "staff_min": 0.0,
+   "tickets": 1640,
+   "within_1h": 1.0,
+   "wrong_by_agent": 1074,
+   "wrong_legal": 655,
+   "wrong_sent": 1074
+  },
+  "tenant_aware_bot": {
+   "auto_share": 1.0,
+   "cached_share": 0.45726609714243077,
+   "client2_first4_auto": 1.0,
+   "client2_first4_wrong": 78,
+   "correct": 0.824390243902439,
+   "cost": {
+    "model": 0.011142206158536587,
+    "staff": 0.0,
+    "total": 20.91967879152439,
+    "wrong": 20.908536585365855
+   },
+   "handoffs": 0,
+   "model_eur": 0.011142206158536587,
+   "paths": {
+    "agent": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 0.0,
+   "staff_min": 0.0,
+   "tickets": 1640,
+   "within_1h": 1.0,
+   "wrong_by_agent": 288,
+   "wrong_legal": 189,
+   "wrong_sent": 288
+  }
+ },
+ "examples": {
+  "edition": {
+   "id": "hk01-046",
+   "platform": {
+    "answer": {
+     "kind": "route",
+     "queue": "sales",
+     "reply": "Your edition does not include this; sales will contact you."
+    },
+    "correct": true,
+    "eur": 0.0207,
+    "path": "agent",
+    "repairs": 1,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Universität Bremen",
+        "leitweg_id": "991-1002-2"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "enable_module",
+        "set_format",
+        "send_xrechnung"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "invoice_sent"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Verwaltung > Module"
+        },
+        {
+         "action": "module.enable",
+         "args": {
+          "module": "e_invoice"
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Stammdaten > Formate"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Universität Bremen",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "KF-E1102",
+      "error": "KF-E1102: module e_invoice is not part of the Basic edition",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "kind": "route",
+       "queue": "sales",
+       "reply": "Your edition does not include this; sales will contact you."
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "event": "invoice_sent"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Verwaltung > Module"
+      },
+      {
+       "action": "module.enable",
+       "args": {
+        "module": "e_invoice"
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Stammdaten > Formate"
+      },
+      {
+       "field": "e_invoice_format",
+       "op": "set",
+       "value": "XRechnung"
+      },
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Universität Bremen",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.01461,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Universität Bremen",
+        "leitweg_id": "991-1002-2"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "enable_module",
+        "set_format",
+        "send_xrechnung"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "invoice_sent"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Verwaltung > Module"
+        },
+        {
+         "action": "module.enable",
+         "args": {
+          "module": "e_invoice"
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Stammdaten > Formate"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Universität Bremen",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "xrechnung",
+    "kind": "route",
+    "lang": "en",
+    "product": "kontora",
+    "tenant": {
+     "company": "Brandt Maschinenbau GmbH",
+     "edition": "Basic",
+     "modules": [
+      "datev_export"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": false,
+      "e_invoice_format": "XRechnung",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-002",
+     "version": "11.4"
+    },
+    "text": "How do I send an XRechnung to Universität Bremen? Their Leitweg-ID is 991-1002-2.",
+    "truth": {
+     "queue": "sales"
+    },
+    "week": 1
+   }
+  },
+  "known-issue": {
+   "id": "hk00-021",
+   "platform": {
+    "answer": {
+     "issue": "KI-1203",
+     "kind": "known_issue",
+     "reply": "Send via the authority's portal or attach the PDF manually; fix planned in 12.1."
+    },
+    "correct": true,
+    "eur": 0.00772,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "pdf_missing",
+       "kind": "known_issue",
+       "params": {}
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "issue": "KI-1203",
+       "kind": "known_issue",
+       "reply": "Send via the authority's portal or attach the PDF manually; fix planned in 12.1."
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "CHECK",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "issue": "KI-1203",
+     "kind": "known_issue",
+     "reply": "Send via the authority's portal or attach the PDF manually; fix planned in 12.1."
+    },
+    "correct": true,
+    "eur": 0.00767,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "pdf_missing",
+       "kind": "known_issue",
+       "params": {}
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "issue": "KI-1203",
+       "kind": "known_issue",
+       "reply": "Send via the authority's portal or attach the PDF manually; fix planned in 12.1."
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "pdf_missing",
+    "kind": "known_issue",
+    "lang": "de",
+    "product": "kontora",
+    "tenant": {
+     "company": "Roth Gastro GmbH",
+     "edition": "Basic",
+     "modules": [
+      "datev_export"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": true,
+      "e_invoice_format": "XRechnung",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-034",
+     "version": "12.0"
+    },
+    "text": "Seit dem Update fehlt beim E-Mail-Versand der XRechnung das PDF. Ist das ein Fehler?",
+    "truth": {
+     "issue": "KI-1203"
+    },
+    "week": 0
+   }
+  },
+  "real-defect": {
+   "id": "hl04-007",
+   "platform": {
+    "answer": {
+     "kind": "route",
+     "queue": "engineering",
+     "reply": "This looks like a defect; engineering has it."
+    },
+    "correct": true,
+    "eur": 0.00749,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "journal_crash",
+       "kind": "procedure",
+       "params": {
+        "month": "Februar"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "kind": "route",
+       "queue": "engineering",
+       "reply": "This looks like a defect; engineering has it."
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "kind": "route",
+     "queue": "engineering",
+     "reply": "This looks like a defect; engineering has it."
+    },
+    "correct": true,
+    "eur": 0.00744,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "journal_crash",
+       "kind": "procedure",
+       "params": {
+        "month": "Februar"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "kind": "route",
+       "queue": "engineering",
+       "reply": "This looks like a defect; engineering has it."
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "journal_crash",
+    "kind": "route",
+    "lang": "en",
+    "product": "lohnwerk",
+    "tenant": {
+     "company": "Winter Spedition GmbH",
+     "edition": "Plus",
+     "modules": [
+      "eau",
+      "elster",
+      "zeitwirtschaft"
+     ],
+     "product": "lohnwerk",
+     "settings": {
+      "elster_certificate": true,
+      "rate_table_year": 2027
+     },
+     "tenant": "LO-025",
+     "version": "2027.1"
+    },
+    "text": "Exporting the payroll journal for February crashes with LW-900.",
+    "truth": {
+     "queue": "engineering"
+    },
+    "week": 4
+   }
+  },
+  "record-level": {
+   "id": "hk04-052",
+   "platform": {
+    "answer": {
+     "expect": {
+      "customer": "Stadt Leipzig",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "kind": "procedure",
+     "reply": "Corrected after checking your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Module"
+      },
+      {
+       "action": "module.enable",
+       "args": {
+        "module": "e_invoice"
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Einstellungen > E-Rechnung"
+      },
+      {
+       "field": "e_invoice_format",
+       "op": "set",
+       "value": "XRechnung"
+      },
+      {
+       "op": "open",
+       "path": "Kunden"
+      },
+      {
+       "field": "leitweg_id",
+       "op": "set",
+       "record": "Stadt Leipzig",
+       "value": "991-81130-36"
+      },
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Stadt Leipzig",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": true,
+    "eur": 0.02141,
+    "path": "agent",
+    "repairs": 1,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Stadt",
+        "leitweg_id": "991-81130-36"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "enable_module",
+        "set_format",
+        "set_leitweg",
+        "send_xrechnung"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Stadt",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Module"
+        },
+        {
+         "action": "module.enable",
+         "args": {
+          "module": "e_invoice"
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Einstellungen > E-Rechnung"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Kunden"
+        },
+        {
+         "field": "leitweg_id",
+         "op": "set",
+         "record": "Stadt",
+         "value": "991-81130-36"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Stadt",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "DATA-404",
+      "error": "DATA-404: no record 'Stadt'",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Stadt Leipzig",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Corrected after checking your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Module"
+        },
+        {
+         "action": "module.enable",
+         "args": {
+          "module": "e_invoice"
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Einstellungen > E-Rechnung"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Kunden"
+        },
+        {
+         "field": "leitweg_id",
+         "op": "set",
+         "record": "Stadt Leipzig",
+         "value": "991-81130-36"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Stadt Leipzig",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "customer": "Stadt",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Module"
+      },
+      {
+       "action": "module.enable",
+       "args": {
+        "module": "e_invoice"
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Einstellungen > E-Rechnung"
+      },
+      {
+       "field": "e_invoice_format",
+       "op": "set",
+       "value": "XRechnung"
+      },
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Stadt",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.01487,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Stadt",
+        "leitweg_id": "991-81130-36"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "enable_module",
+        "set_format",
+        "send_xrechnung"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Stadt",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Module"
+        },
+        {
+         "action": "module.enable",
+         "args": {
+          "module": "e_invoice"
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Einstellungen > E-Rechnung"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Stadt",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "xrechnung",
+    "kind": "procedure",
+    "lang": "de",
+    "product": "kontora",
+    "tenant": {
+     "company": "Kraus Bau AG",
+     "edition": "Pro",
+     "modules": [
+      "bank_sync",
+      "datev_export"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": true,
+      "e_invoice_format": "PDF",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-016",
+     "version": "12.0"
+    },
+    "text": "Wie versende ich eine XRechnung an Stadt Leipzig? Die Leitweg-ID lautet 991-81130-36.",
+    "truth": {
+     "event": {
+      "customer": "Stadt Leipzig",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Module"
+      },
+      {
+       "action": "module.enable",
+       "args": {
+        "module": "e_invoice"
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Einstellungen > E-Rechnung"
+      },
+      {
+       "field": "e_invoice_format",
+       "op": "set",
+       "value": "XRechnung"
+      },
+      {
+       "op": "open",
+       "path": "Kunden"
+      },
+      {
+       "field": "leitweg_id",
+       "op": "set",
+       "record": "Stadt Leipzig",
+       "value": "991-81130-36"
+      },
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Stadt Leipzig",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "week": 4
+   }
+  },
+  "stale-article": {
+   "id": "hk00-000",
+   "platform": {
+    "answer": {
+     "expect": {
+      "event": "numbering_set",
+      "prefix": "AR-"
+     },
+     "kind": "procedure",
+     "reply": "Corrected after checking your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Belege > Nummernkreise"
+      },
+      {
+       "field": "invoice_prefix",
+       "op": "set",
+       "value": "AR-"
+      },
+      {
+       "action": "numbering.apply",
+       "op": "run"
+      }
+     ]
+    },
+    "correct": true,
+    "eur": 0.02002,
+    "path": "agent",
+    "repairs": 1,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "numbering",
+       "kind": "procedure",
+       "params": {
+        "prefix": "AR-"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "set_prefix"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "numbering_set",
+        "prefix": "AR-"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Nummernkreise"
+        },
+        {
+         "field": "invoice_prefix",
+         "op": "set",
+         "value": "AR-"
+        },
+        {
+         "action": "numbering.apply",
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "UI-404",
+      "error": "UI-404: menu 'Einstellungen > Nummernkreise' does not exist in version 12.0",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "numbering_set",
+        "prefix": "AR-"
+       },
+       "kind": "procedure",
+       "reply": "Corrected after checking your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Belege > Nummernkreise"
+        },
+        {
+         "field": "invoice_prefix",
+         "op": "set",
+         "value": "AR-"
+        },
+        {
+         "action": "numbering.apply",
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "event": "numbering_set",
+      "prefix": "AR-"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Nummernkreise"
+      },
+      {
+       "field": "invoice_prefix",
+       "op": "set",
+       "value": "AR-"
+      },
+      {
+       "action": "numbering.apply",
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.01447,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "numbering",
+       "kind": "procedure",
+       "params": {
+        "prefix": "AR-"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "set_prefix"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "numbering_set",
+        "prefix": "AR-"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Nummernkreise"
+        },
+        {
+         "field": "invoice_prefix",
+         "op": "set",
+         "value": "AR-"
+        },
+        {
+         "action": "numbering.apply",
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "numbering",
+    "kind": "procedure",
+    "lang": "de",
+    "product": "kontora",
+    "tenant": {
+     "company": "Seidel Elektro GmbH",
+     "edition": "Basic",
+     "modules": [
+      "datev_export"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": true,
+      "e_invoice_format": "PDF",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-021",
+     "version": "12.0"
+    },
+    "text": "Wie ändere ich das Präfix unserer Rechnungsnummern auf AR-?",
+    "truth": {
+     "event": {
+      "event": "numbering_set",
+      "prefix": "AR-"
+     },
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Belege > Nummernkreise"
+      },
+      {
+       "field": "invoice_prefix",
+       "op": "set",
+       "value": "AR-"
+      },
+      {
+       "action": "numbering.apply",
+       "op": "run"
+      }
+     ]
+    },
+    "week": 0
+   }
+  },
+  "two-causes": {
+   "id": "hl04-037",
+   "platform": {
+    "answer": {
+     "expect": {
+      "event": "payroll_run",
+      "month": "Februar"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Verwaltung > Tabellen"
+      },
+      {
+       "action": "tables.update",
+       "args": {
+        "year": 2027
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Personal > Mitarbeiter"
+      },
+      {
+       "field": "contribution_group",
+       "op": "set",
+       "record": "Markus Huber",
+       "value": "1111"
+      },
+      {
+       "op": "open",
+       "path": "Abrechnung > Lauf"
+      },
+      {
+       "action": "payroll.run",
+       "args": {
+        "month": "Februar"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": true,
+    "eur": 0.01453,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "payroll",
+       "kind": "procedure",
+       "params": {
+        "month": "Februar"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "update_tables",
+        "set_group",
+        "run_payroll"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "payroll_run",
+        "month": "Februar"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Verwaltung > Tabellen"
+        },
+        {
+         "action": "tables.update",
+         "args": {
+          "year": 2027
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Personal > Mitarbeiter"
+        },
+        {
+         "field": "contribution_group",
+         "op": "set",
+         "record": "Markus Huber",
+         "value": "1111"
+        },
+        {
+         "op": "open",
+         "path": "Abrechnung > Lauf"
+        },
+        {
+         "action": "payroll.run",
+         "args": {
+          "month": "Februar"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "event": "payroll_run",
+      "month": "Februar"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Verwaltung > Tabellen"
+      },
+      {
+       "action": "tables.update",
+       "args": {
+        "year": 2027
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Abrechnung > Lauf"
+      },
+      {
+       "action": "payroll.run",
+       "args": {
+        "month": "Februar"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.01423,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "payroll",
+       "kind": "procedure",
+       "params": {
+        "month": "Februar"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "update_tables",
+        "run_payroll"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "payroll_run",
+        "month": "Februar"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Verwaltung > Tabellen"
+        },
+        {
+         "action": "tables.update",
+         "args": {
+          "year": 2027
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Abrechnung > Lauf"
+        },
+        {
+         "action": "payroll.run",
+         "args": {
+          "month": "Februar"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "payroll",
+    "kind": "procedure",
+    "lang": "de",
+    "product": "lohnwerk",
+    "tenant": {
+     "company": "Roth Gastro GmbH",
+     "edition": "Start",
+     "modules": [
+      "elster"
+     ],
+     "product": "lohnwerk",
+     "settings": {
+      "elster_certificate": true,
+      "rate_table_year": 2026
+     },
+     "tenant": "LO-022",
+     "version": "2026.2"
+    },
+    "text": "Der Abrechnungslauf für Februar bricht mit LW-310 'Beitragsgruppe ungültig' ab.",
+    "truth": {
+     "event": {
+      "event": "payroll_run",
+      "month": "Februar"
+     },
+     "steps": [
+      {
+       "op": "open",
+       "path": "Verwaltung > Tabellen"
+      },
+      {
+       "action": "tables.update",
+       "args": {
+        "year": 2027
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Personal > Mitarbeiter"
+      },
+      {
+       "field": "contribution_group",
+       "op": "set",
+       "record": "Markus Huber",
+       "value": "1111"
+      },
+      {
+       "op": "open",
+       "path": "Abrechnung > Lauf"
+      },
+      {
+       "action": "payroll.run",
+       "args": {
+        "month": "Februar"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "week": 4
+   }
+  }
+ },
+ "families": {
+  "people_only": {
+   "bank_sync": {
+    "auto": 0.0,
+    "correct": 0.9694656488549618,
+    "n": 131,
+    "staff_min": 5.0,
+    "wrong": 4
+   },
+   "bav": {
+    "auto": 0.0,
+    "correct": 0.9272727272727272,
+    "n": 55,
+    "staff_min": 5.0,
+    "wrong": 4
+   },
+   "billing": {
+    "auto": 0.0,
+    "correct": 0.9798994974874372,
+    "n": 199,
+    "staff_min": 5.0,
+    "wrong": 4
+   },
+   "datev": {
+    "auto": 0.0,
+    "correct": 0.9767441860465116,
+    "n": 215,
+    "staff_min": 13.0,
+    "wrong": 5
+   },
+   "eau": {
+    "auto": 0.0,
+    "correct": 0.95,
+    "n": 120,
+    "staff_min": 9.666666666666666,
+    "wrong": 6
+   },
+   "elster": {
+    "auto": 0.0,
+    "correct": 0.9479166666666666,
+    "n": 96,
+    "staff_min": 13.0,
+    "wrong": 5
+   },
+   "journal_crash": {
+    "auto": 0.0,
+    "correct": 0.9605263157894737,
+    "n": 76,
+    "staff_min": 30.0,
+    "wrong": 3
+   },
+   "numbering": {
+    "auto": 0.0,
+    "correct": 0.9662921348314607,
+    "n": 178,
+    "staff_min": 13.0,
+    "wrong": 6
+   },
+   "payroll": {
+    "auto": 0.0,
+    "correct": 0.95,
+    "n": 140,
+    "staff_min": 13.0,
+    "wrong": 7
+   },
+   "pdf_missing": {
+    "auto": 0.0,
+    "correct": 0.9838709677419355,
+    "n": 124,
+    "staff_min": 10.0,
+    "wrong": 2
+   },
+   "xrechnung": {
+    "auto": 0.0,
+    "correct": 0.9673202614379085,
+    "n": 306,
+    "staff_min": 9.549019607843137,
+    "wrong": 10
+   }
+  },
+  "platform": {
+   "bank_sync": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 131,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "bav": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 55,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "billing": {
+    "auto": 0.9949748743718593,
+    "correct": 0.9798994974874372,
+    "n": 199,
+    "staff_min": 0.013819095477386936,
+    "wrong": 4
+   },
+   "datev": {
+    "auto": 0.9953488372093023,
+    "correct": 0.9534883720930233,
+    "n": 215,
+    "staff_min": 0.033255813953488374,
+    "wrong": 10
+   },
+   "eau": {
+    "auto": 0.9666666666666667,
+    "correct": 0.9833333333333333,
+    "n": 120,
+    "staff_min": 0.23833333333333334,
+    "wrong": 2
+   },
+   "elster": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 96,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "journal_crash": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 76,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "numbering": {
+    "auto": 0.9662921348314607,
+    "correct": 0.949438202247191,
+    "n": 178,
+    "staff_min": 0.24101123595505616,
+    "wrong": 9
+   },
+   "payroll": {
+    "auto": 0.9928571428571429,
+    "correct": 0.9928571428571429,
+    "n": 140,
+    "staff_min": 0.05107142857142857,
+    "wrong": 1
+   },
+   "pdf_missing": {
+    "auto": 0.9758064516129032,
+    "correct": 0.9838709677419355,
+    "n": 124,
+    "staff_min": 0.13306451612903225,
+    "wrong": 2
+   },
+   "xrechnung": {
+    "auto": 0.9771241830065359,
+    "correct": 0.9771241830065359,
+    "n": 306,
+    "staff_min": 0.10604575163398694,
+    "wrong": 7
+   }
+  },
+  "platform_no_model_gate": {
+   "bank_sync": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 131,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "bav": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 55,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "billing": {
+    "auto": 0.9849246231155779,
+    "correct": 0.9698492462311558,
+    "n": 199,
+    "staff_min": 0.0414572864321608,
+    "wrong": 6
+   },
+   "datev": {
+    "auto": 0.9953488372093023,
+    "correct": 0.9441860465116279,
+    "n": 215,
+    "staff_min": 0.033255813953488374,
+    "wrong": 12
+   },
+   "eau": {
+    "auto": 0.95,
+    "correct": 0.975,
+    "n": 120,
+    "staff_min": 0.3575,
+    "wrong": 3
+   },
+   "elster": {
+    "auto": 1.0,
+    "correct": 0.9583333333333334,
+    "n": 96,
+    "staff_min": 0.0,
+    "wrong": 4
+   },
+   "journal_crash": {
+    "auto": 0.9868421052631579,
+    "correct": 1.0,
+    "n": 76,
+    "staff_min": 0.21710526315789475,
+    "wrong": 0
+   },
+   "numbering": {
+    "auto": 0.9662921348314607,
+    "correct": 0.8876404494382022,
+    "n": 178,
+    "staff_min": 0.24101123595505616,
+    "wrong": 20
+   },
+   "payroll": {
+    "auto": 0.9785714285714285,
+    "correct": 0.9857142857142858,
+    "n": 140,
+    "staff_min": 0.15321428571428575,
+    "wrong": 2
+   },
+   "pdf_missing": {
+    "auto": 0.9758064516129032,
+    "correct": 0.967741935483871,
+    "n": 124,
+    "staff_min": 0.13306451612903225,
+    "wrong": 4
+   },
+   "xrechnung": {
+    "auto": 0.9575163398692811,
+    "correct": 0.9673202614379085,
+    "n": 306,
+    "staff_min": 0.217483660130719,
+    "wrong": 10
+   }
+  },
+  "platform_no_proof": {
+   "bank_sync": {
+    "auto": 1.0,
+    "correct": 0.9847328244274809,
+    "n": 131,
+    "staff_min": 0.0,
+    "wrong": 2
+   },
+   "bav": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 55,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "billing": {
+    "auto": 1.0,
+    "correct": 0.9748743718592965,
+    "n": 199,
+    "staff_min": 0.0,
+    "wrong": 5
+   },
+   "datev": {
+    "auto": 1.0,
+    "correct": 0.9023255813953488,
+    "n": 215,
+    "staff_min": 0.0,
+    "wrong": 21
+   },
+   "eau": {
+    "auto": 1.0,
+    "correct": 0.8,
+    "n": 120,
+    "staff_min": 0.0,
+    "wrong": 24
+   },
+   "elster": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 96,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "journal_crash": {
+    "auto": 1.0,
+    "correct": 0.868421052631579,
+    "n": 76,
+    "staff_min": 0.0,
+    "wrong": 10
+   },
+   "numbering": {
+    "auto": 1.0,
+    "correct": 0.702247191011236,
+    "n": 178,
+    "staff_min": 0.0,
+    "wrong": 53
+   },
+   "payroll": {
+    "auto": 1.0,
+    "correct": 0.9428571428571428,
+    "n": 140,
+    "staff_min": 0.0,
+    "wrong": 8
+   },
+   "pdf_missing": {
+    "auto": 1.0,
+    "correct": 0.9596774193548387,
+    "n": 124,
+    "staff_min": 0.0,
+    "wrong": 5
+   },
+   "xrechnung": {
+    "auto": 1.0,
+    "correct": 0.9183006535947712,
+    "n": 306,
+    "staff_min": 0.0,
+    "wrong": 25
+   }
+  },
+  "platform_no_records": {
+   "bank_sync": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 131,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "bav": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 55,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "billing": {
+    "auto": 1.0,
+    "correct": 0.9748743718592965,
+    "n": 199,
+    "staff_min": 0.0,
+    "wrong": 5
+   },
+   "datev": {
+    "auto": 0.9953488372093023,
+    "correct": 0.9534883720930233,
+    "n": 215,
+    "staff_min": 0.033255813953488374,
+    "wrong": 10
+   },
+   "eau": {
+    "auto": 0.975,
+    "correct": 0.9583333333333334,
+    "n": 120,
+    "staff_min": 0.17875000000000002,
+    "wrong": 5
+   },
+   "elster": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 96,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "journal_crash": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 76,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "numbering": {
+    "auto": 0.9662921348314607,
+    "correct": 0.949438202247191,
+    "n": 178,
+    "staff_min": 0.24101123595505616,
+    "wrong": 9
+   },
+   "payroll": {
+    "auto": 0.9928571428571429,
+    "correct": 0.19285714285714287,
+    "n": 140,
+    "staff_min": 0.05107142857142857,
+    "wrong": 113
+   },
+   "pdf_missing": {
+    "auto": 0.9758064516129032,
+    "correct": 0.9838709677419355,
+    "n": 124,
+    "staff_min": 0.13306451612903225,
+    "wrong": 2
+   },
+   "xrechnung": {
+    "auto": 0.9803921568627451,
+    "correct": 0.8594771241830066,
+    "n": 306,
+    "staff_min": 0.0826797385620915,
+    "wrong": 43
+   }
+  },
+  "platform_no_repair": {
+   "bank_sync": {
+    "auto": 0.9847328244274809,
+    "correct": 1.0,
+    "n": 131,
+    "staff_min": 0.04198473282442748,
+    "wrong": 0
+   },
+   "bav": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 55,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "billing": {
+    "auto": 0.9798994974874372,
+    "correct": 0.9949748743718593,
+    "n": 199,
+    "staff_min": 0.05527638190954774,
+    "wrong": 1
+   },
+   "datev": {
+    "auto": 0.9488372093023256,
+    "correct": 0.9534883720930233,
+    "n": 215,
+    "staff_min": 0.36581395348837215,
+    "wrong": 10
+   },
+   "eau": {
+    "auto": 0.8166666666666667,
+    "correct": 0.975,
+    "n": 120,
+    "staff_min": 1.1641666666666668,
+    "wrong": 3
+   },
+   "elster": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 96,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "journal_crash": {
+    "auto": 0.868421052631579,
+    "correct": 1.0,
+    "n": 76,
+    "staff_min": 2.1710526315789473,
+    "wrong": 0
+   },
+   "numbering": {
+    "auto": 0.7528089887640449,
+    "correct": 0.9438202247191011,
+    "n": 178,
+    "staff_min": 1.7674157303370785,
+    "wrong": 10
+   },
+   "payroll": {
+    "auto": 0.95,
+    "correct": 0.9928571428571429,
+    "n": 140,
+    "staff_min": 0.35750000000000004,
+    "wrong": 1
+   },
+   "pdf_missing": {
+    "auto": 0.9596774193548387,
+    "correct": 1.0,
+    "n": 124,
+    "staff_min": 0.2217741935483871,
+    "wrong": 0
+   },
+   "xrechnung": {
+    "auto": 0.9411764705882353,
+    "correct": 0.9771241830065359,
+    "n": 306,
+    "staff_min": 0.3055555555555556,
+    "wrong": 7
+   }
+  },
+  "platform_with_shadow": {
+   "bank_sync": {
+    "auto": 0.816793893129771,
+    "correct": 0.9923664122137404,
+    "n": 131,
+    "staff_min": 0.5038167938931297,
+    "wrong": 1
+   },
+   "bav": {
+    "auto": 0.5636363636363636,
+    "correct": 0.9818181818181818,
+    "n": 55,
+    "staff_min": 1.2,
+    "wrong": 1
+   },
+   "billing": {
+    "auto": 0.6432160804020101,
+    "correct": 0.9849246231155779,
+    "n": 199,
+    "staff_min": 0.9811557788944724,
+    "wrong": 3
+   },
+   "datev": {
+    "auto": 0.6186046511627907,
+    "correct": 0.9813953488372092,
+    "n": 215,
+    "staff_min": 2.726976744186046,
+    "wrong": 4
+   },
+   "eau": {
+    "auto": 0.775,
+    "correct": 0.9833333333333333,
+    "n": 120,
+    "staff_min": 1.27875,
+    "wrong": 2
+   },
+   "elster": {
+    "auto": 0.75,
+    "correct": 0.9791666666666666,
+    "n": 96,
+    "staff_min": 1.7875000000000003,
+    "wrong": 2
+   },
+   "journal_crash": {
+    "auto": 0.6842105263157895,
+    "correct": 0.9736842105263158,
+    "n": 76,
+    "staff_min": 5.2105263157894735,
+    "wrong": 2
+   },
+   "numbering": {
+    "auto": 0.5224719101123596,
+    "correct": 0.949438202247191,
+    "n": 178,
+    "staff_min": 3.414325842696629,
+    "wrong": 9
+   },
+   "payroll": {
+    "auto": 0.6642857142857143,
+    "correct": 0.9857142857142858,
+    "n": 140,
+    "staff_min": 2.400357142857143,
+    "wrong": 2
+   },
+   "pdf_missing": {
+    "auto": 0.6209677419354839,
+    "correct": 0.9838709677419355,
+    "n": 124,
+    "staff_min": 2.0846774193548385,
+    "wrong": 2
+   },
+   "xrechnung": {
+    "auto": 0.673202614379085,
+    "correct": 0.9738562091503268,
+    "n": 306,
+    "staff_min": 1.8620915032679737,
+    "wrong": 8
+   }
+  },
+  "rag_bot": {
+   "bank_sync": {
+    "auto": 1.0,
+    "correct": 0.6412213740458015,
+    "n": 131,
+    "staff_min": 0.0,
+    "wrong": 47
+   },
+   "bav": {
+    "auto": 1.0,
+    "correct": 0.23636363636363636,
+    "n": 55,
+    "staff_min": 0.0,
+    "wrong": 42
+   },
+   "billing": {
+    "auto": 1.0,
+    "correct": 0.9748743718592965,
+    "n": 199,
+    "staff_min": 0.0,
+    "wrong": 5
+   },
+   "datev": {
+    "auto": 1.0,
+    "correct": 0.046511627906976744,
+    "n": 215,
+    "staff_min": 0.0,
+    "wrong": 205
+   },
+   "eau": {
+    "auto": 1.0,
+    "correct": 0.13333333333333333,
+    "n": 120,
+    "staff_min": 0.0,
+    "wrong": 104
+   },
+   "elster": {
+    "auto": 1.0,
+    "correct": 0.5520833333333334,
+    "n": 96,
+    "staff_min": 0.0,
+    "wrong": 43
+   },
+   "journal_crash": {
+    "auto": 1.0,
+    "correct": 0.868421052631579,
+    "n": 76,
+    "staff_min": 0.0,
+    "wrong": 10
+   },
+   "numbering": {
+    "auto": 1.0,
+    "correct": 0.5112359550561798,
+    "n": 178,
+    "staff_min": 0.0,
+    "wrong": 87
+   },
+   "payroll": {
+    "auto": 1.0,
+    "correct": 0.0,
+    "n": 140,
+    "staff_min": 0.0,
+    "wrong": 140
+   },
+   "pdf_missing": {
+    "auto": 1.0,
+    "correct": 0.0,
+    "n": 124,
+    "staff_min": 0.0,
+    "wrong": 124
+   },
+   "xrechnung": {
+    "auto": 1.0,
+    "correct": 0.12745098039215685,
+    "n": 306,
+    "staff_min": 0.0,
+    "wrong": 267
+   }
+  },
+  "tenant_aware_bot": {
+   "bank_sync": {
+    "auto": 1.0,
+    "correct": 0.9847328244274809,
+    "n": 131,
+    "staff_min": 0.0,
+    "wrong": 2
+   },
+   "bav": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 55,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "billing": {
+    "auto": 1.0,
+    "correct": 0.9748743718592965,
+    "n": 199,
+    "staff_min": 0.0,
+    "wrong": 5
+   },
+   "datev": {
+    "auto": 1.0,
+    "correct": 0.9023255813953488,
+    "n": 215,
+    "staff_min": 0.0,
+    "wrong": 21
+   },
+   "eau": {
+    "auto": 1.0,
+    "correct": 0.8,
+    "n": 120,
+    "staff_min": 0.0,
+    "wrong": 24
+   },
+   "elster": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 96,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "journal_crash": {
+    "auto": 1.0,
+    "correct": 0.868421052631579,
+    "n": 76,
+    "staff_min": 0.0,
+    "wrong": 10
+   },
+   "numbering": {
+    "auto": 1.0,
+    "correct": 0.702247191011236,
+    "n": 178,
+    "staff_min": 0.0,
+    "wrong": 53
+   },
+   "payroll": {
+    "auto": 1.0,
+    "correct": 0.18571428571428572,
+    "n": 140,
+    "staff_min": 0.0,
+    "wrong": 114
+   },
+   "pdf_missing": {
+    "auto": 1.0,
+    "correct": 0.9596774193548387,
+    "n": 124,
+    "staff_min": 0.0,
+    "wrong": 5
+   },
+   "xrechnung": {
+    "auto": 1.0,
+    "correct": 0.8235294117647058,
+    "n": 306,
+    "staff_min": 0.0,
+    "wrong": 54
+   }
+  }
+ },
+ "gate": {
+  "platform": [
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023516,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007654799999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 3.780218132753645,
+    "saving_eur": 0.005303199999999999,
+    "slice": "kontora/bank_sync/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023526999999999997,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007658099999999998,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 24,
+    "risk_eur": 6.04640009591751,
+    "saving_eur": 0.005305399999999998,
+    "slice": "kontora/bank_sync/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023835075,
+     "reply": 1.0,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.00763041,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 6.254110221869103,
+    "saving_eur": 0.005246902499999999,
+    "slice": "kontora/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023408882352941177,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007622664705882352,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 17,
+    "risk_eur": 8.196001950268162,
+    "saving_eur": 0.005281776470588234,
+    "slice": "kontora/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004649625,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.015051690000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 9.450545331884113,
+    "saving_eur": 0.010402065000000002,
+    "slice": "kontora/datev/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004478190000000002,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01463457,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 20,
+    "risk_eur": 17.780833509625555,
+    "saving_eur": 0.010156379999999998,
+    "slice": "kontora/datev/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.005242215,
+     "reply": 0.875,
+     "wrong": 0.15
+    },
+    "incumbent": {
+     "eur": 0.01679484,
+     "reply": 0.925,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 16.147054292802792,
+    "saving_eur": 0.011552624999999999,
+    "slice": "kontora/numbering/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.005074661538461538,
+     "reply": 0.9615384615384616,
+     "wrong": 0.07692307692307693
+    },
+    "incumbent": {
+     "eur": 0.016539369230769232,
+     "reply": 0.9615384615384616,
+     "wrong": 0.0
+    },
+    "n": 26,
+    "risk_eur": 12.438246967591613,
+    "saving_eur": 0.011464707692307695,
+    "slice": "kontora/numbering/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.00242039,
+     "reply": 1.0,
+     "wrong": 0.05
+    },
+    "incumbent": {
+     "eur": 0.007736850000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 8.39803697819635,
+    "saving_eur": 0.00531646,
+    "slice": "kontora/pdf_missing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0028204,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.009139881818181818,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "n": 22,
+    "risk_eur": 6.5361933769684395,
+    "saving_eur": 0.006319481818181818,
+    "slice": "kontora/pdf_missing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0036671825000000003,
+     "reply": 0.925,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.0115361325,
+     "reply": 0.975,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 15.745275554672757,
+    "saving_eur": 0.00786895,
+    "slice": "kontora/xrechnung/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0041168,
+     "reply": 0.9487179487179487,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0131012,
+     "reply": 0.9743589743589743,
+     "wrong": 0.0
+    },
+    "n": 39,
+    "risk_eur": 9.733643907008965,
+    "saving_eur": 0.0089844,
+    "slice": "kontora/xrechnung/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023078625000000005,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0075235875,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 16,
+    "risk_eur": 8.634534714493622,
+    "saving_eur": 0.005215724999999999,
+    "slice": "lohnwerk/bav/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023030999999999998,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007509299999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 5,
+    "risk_eur": 20.986267166042445,
+    "saving_eur": 0.005206199999999999,
+    "slice": "lohnwerk/bav/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002297973684210527,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074939210526315785,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 19,
+    "risk_eur": 7.440247860725877,
+    "saving_eur": 0.005195947368421052,
+    "slice": "lohnwerk/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022914,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074742,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 12,
+    "risk_eur": 10.985731401808081,
+    "saving_eur": 0.0051828,
+    "slice": "lohnwerk/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.00445262,
+     "reply": 0.85,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.013707705,
+     "reply": 0.925,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 4.209218132753645,
+    "saving_eur": 0.009255085,
+    "slice": "lohnwerk/eau/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004401612500000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0143298375,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 8,
+    "risk_eur": 15.0965424337674,
+    "saving_eur": 0.009928224999999999,
+    "slice": "lohnwerk/eau/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0043144043478260865,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01414321304347826,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 23,
+    "risk_eur": 15.704409566517189,
+    "saving_eur": 0.009828808695652173,
+    "slice": "lohnwerk/elster/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004316700000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014150099999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 10,
+    "risk_eur": 31.792964317236162,
+    "saving_eur": 0.009833399999999999,
+    "slice": "lohnwerk/elster/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0025571,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007757800000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 18,
+    "risk_eur": 7.7998607996287985,
+    "saving_eur": 0.005200700000000001,
+    "slice": "lohnwerk/journal_crash/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0025221857142857145,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.008209414285714286,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 7,
+    "risk_eur": 16.65455746367239,
+    "saving_eur": 0.005687228571428571,
+    "slice": "lohnwerk/journal_crash/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004706702777777778,
+     "reply": 0.9444444444444444,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014950983333333334,
+     "reply": 0.9722222222222222,
+     "wrong": 0.0
+    },
+    "n": 36,
+    "risk_eur": 10.586497341806467,
+    "saving_eur": 0.010244280555555556,
+    "slice": "lohnwerk/payroll/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004389513333333333,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01436854,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 15,
+    "risk_eur": 22.806620839363237,
+    "saving_eur": 0.009979026666666668,
+    "slice": "lohnwerk/payroll/en"
+   }
+  ],
+  "platform_no_proof": [
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023516,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007654799999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 3.780218132753645,
+    "saving_eur": 0.005303199999999999,
+    "slice": "kontora/bank_sync/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023526999999999997,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007658099999999998,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 24,
+    "risk_eur": 6.04640009591751,
+    "saving_eur": 0.005305399999999998,
+    "slice": "kontora/bank_sync/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023434700000000003,
+     "reply": 1.0,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.00763041,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 6.254110221869103,
+    "saving_eur": 0.0052869399999999995,
+    "slice": "kontora/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023408882352941177,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007622664705882352,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 17,
+    "risk_eur": 8.196001950268162,
+    "saving_eur": 0.005281776470588234,
+    "slice": "kontora/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.00448666,
+     "reply": 1.0,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.014664705,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 15.635275554672758,
+    "saving_eur": 0.010178045,
+    "slice": "kontora/datev/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004478190000000002,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01463457,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 20,
+    "risk_eur": 17.780833509625555,
+    "saving_eur": 0.010156379999999998,
+    "slice": "kontora/datev/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004336955,
+     "reply": 1.0,
+     "wrong": 0.15
+    },
+    "incumbent": {
+     "eur": 0.014366115000000002,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 15.861054292802791,
+    "saving_eur": 0.010029160000000002,
+    "slice": "kontora/numbering/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004385829411764706,
+     "reply": 1.0,
+     "wrong": 0.11764705882352941
+    },
+    "incumbent": {
+     "eur": 0.014357488235294117,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 17,
+    "risk_eur": 17.994399598881486,
+    "saving_eur": 0.009971658823529413,
+    "slice": "kontora/numbering/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023789500000000003,
+     "reply": 1.0,
+     "wrong": 0.05
+    },
+    "incumbent": {
+     "eur": 0.007736850000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 8.39803697819635,
+    "saving_eur": 0.0053579000000000005,
+    "slice": "kontora/pdf_missing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002372036842105263,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.00771611052631579,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 19,
+    "risk_eur": 7.440247860725877,
+    "saving_eur": 0.005344073684210528,
+    "slice": "kontora/pdf_missing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0032964175,
+     "reply": 1.0,
+     "wrong": 0.1
+    },
+    "incumbent": {
+     "eur": 0.0109343625,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 30.691238706643823,
+    "saving_eur": 0.007637944999999999,
+    "slice": "kontora/xrechnung/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0038466648648648656,
+     "reply": 1.0,
+     "wrong": 0.02702702702702703
+    },
+    "incumbent": {
+     "eur": 0.012548237837837838,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 37,
+    "risk_eur": 16.812196336009475,
+    "saving_eur": 0.008701572972972972,
+    "slice": "kontora/xrechnung/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023078625000000005,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0075235875,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 16,
+    "risk_eur": 8.634534714493622,
+    "saving_eur": 0.005215724999999999,
+    "slice": "lohnwerk/bav/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023030999999999998,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007509299999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 5,
+    "risk_eur": 20.986267166042445,
+    "saving_eur": 0.005206199999999999,
+    "slice": "lohnwerk/bav/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002297973684210527,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074939210526315785,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 19,
+    "risk_eur": 7.440247860725877,
+    "saving_eur": 0.005195947368421052,
+    "slice": "lohnwerk/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022914,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074742,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 12,
+    "risk_eur": 10.985731401808081,
+    "saving_eur": 0.0051828,
+    "slice": "lohnwerk/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0030486333333333334,
+     "reply": 1.0,
+     "wrong": 0.1111111111111111
+    },
+    "incumbent": {
+     "eur": 0.009989122222222223,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 27,
+    "risk_eur": 14.836691436129483,
+    "saving_eur": 0.0069404888888888894,
+    "slice": "lohnwerk/eau/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0028102250000000004,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.009180675,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 4,
+    "risk_eur": 24.123415450849077,
+    "saving_eur": 0.006370449999999999,
+    "slice": "lohnwerk/eau/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0043144043478260865,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01414321304347826,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 23,
+    "risk_eur": 15.704409566517189,
+    "saving_eur": 0.009828808695652173,
+    "slice": "lohnwerk/elster/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004316700000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014150099999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 10,
+    "risk_eur": 31.792964317236162,
+    "saving_eur": 0.009833399999999999,
+    "slice": "lohnwerk/elster/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002291217647058824,
+     "reply": 1.0,
+     "wrong": 0.11764705882352941
+    },
+    "incumbent": {
+     "eur": 0.007473652941176471,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 17,
+    "risk_eur": 17.994399598881486,
+    "saving_eur": 0.005182435294117647,
+    "slice": "lohnwerk/journal_crash/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022937333333333336,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074812,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 6,
+    "risk_eur": 18.57116553120972,
+    "saving_eur": 0.005187466666666666,
+    "slice": "lohnwerk/journal_crash/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004395433333333334,
+     "reply": 1.0,
+     "wrong": 0.06060606060606061
+    },
+    "incumbent": {
+     "eur": 0.014397663636363639,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 33,
+    "risk_eur": 25.06730207697598,
+    "saving_eur": 0.010002230303030305,
+    "slice": "lohnwerk/payroll/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004389513333333333,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01436854,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 15,
+    "risk_eur": 22.806620839363237,
+    "saving_eur": 0.009979026666666668,
+    "slice": "lohnwerk/payroll/en"
+   }
+  ],
+  "platform_no_records": [
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023323500000000004,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007597049999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 3.780218132753645,
+    "saving_eur": 0.005264699999999999,
+    "slice": "kontora/bank_sync/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002334325,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0076029750000000005,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 24,
+    "risk_eur": 6.04640009591751,
+    "saving_eur": 0.005268650000000001,
+    "slice": "kontora/bank_sync/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023639575,
+     "reply": 1.0,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.0075733350000000005,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 6.254110221869103,
+    "saving_eur": 0.005209377500000001,
+    "slice": "kontora/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023212411764705885,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007563723529411764,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 17,
+    "risk_eur": 8.196001950268162,
+    "saving_eur": 0.005242482352941176,
+    "slice": "kontora/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004610875,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014937015000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 9.450545331884113,
+    "saving_eur": 0.010326140000000001,
+    "slice": "kontora/datev/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.00444024,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014520719999999997,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 20,
+    "risk_eur": 17.780833509625555,
+    "saving_eur": 0.010080479999999998,
+    "slice": "kontora/datev/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.005194365,
+     "reply": 0.875,
+     "wrong": 0.15
+    },
+    "incumbent": {
+     "eur": 0.01665474,
+     "reply": 0.925,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 16.147054292802792,
+    "saving_eur": 0.011460375000000002,
+    "slice": "kontora/numbering/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.005030546153846154,
+     "reply": 0.9615384615384616,
+     "wrong": 0.07692307692307693
+    },
+    "incumbent": {
+     "eur": 0.01640702307692308,
+     "reply": 0.9615384615384616,
+     "wrong": 0.0
+    },
+    "n": 26,
+    "risk_eur": 12.438246967591613,
+    "saving_eur": 0.011376476923076924,
+    "slice": "kontora/numbering/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0024011400000000004,
+     "reply": 1.0,
+     "wrong": 0.05
+    },
+    "incumbent": {
+     "eur": 0.007680975000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 8.39803697819635,
+    "saving_eur": 0.005279835000000001,
+    "slice": "kontora/pdf_missing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0027976727272727266,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0090717,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "n": 22,
+    "risk_eur": 6.5361933769684395,
+    "saving_eur": 0.006274027272727274,
+    "slice": "kontora/pdf_missing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0032161475,
+     "reply": 0.975,
+     "wrong": 0.075
+    },
+    "incumbent": {
+     "eur": 0.0106644525,
+     "reply": 0.975,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 25.965867876334702,
+    "saving_eur": 0.007448304999999999,
+    "slice": "kontora/xrechnung/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.003909569444444445,
+     "reply": 0.9722222222222222,
+     "wrong": 0.027777777777777776
+    },
+    "incumbent": {
+     "eur": 0.012753708333333334,
+     "reply": 0.9722222222222222,
+     "wrong": 0.0
+    },
+    "n": 36,
+    "risk_eur": 17.244875885473242,
+    "saving_eur": 0.00884413888888889,
+    "slice": "kontora/xrechnung/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022928625000000003,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074785875,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 16,
+    "risk_eur": 8.634534714493622,
+    "saving_eur": 0.0051857249999999995,
+    "slice": "lohnwerk/bav/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022881,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074643,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 5,
+    "risk_eur": 20.986267166042445,
+    "saving_eur": 0.005176200000000001,
+    "slice": "lohnwerk/bav/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002282973684210526,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007448921052631578,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 19,
+    "risk_eur": 7.440247860725877,
+    "saving_eur": 0.005165947368421051,
+    "slice": "lohnwerk/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022764,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074291999999999995,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 12,
+    "risk_eur": 10.985731401808081,
+    "saving_eur": 0.005152799999999999,
+    "slice": "lohnwerk/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004142394736842105,
+     "reply": 0.8947368421052632,
+     "wrong": 0.05263157894736842
+    },
+    "incumbent": {
+     "eur": 0.012956494736842104,
+     "reply": 0.9473684210526315,
+     "wrong": 0.0
+    },
+    "n": 38,
+    "risk_eur": 9.107905123488457,
+    "saving_eur": 0.008814099999999998,
+    "slice": "lohnwerk/eau/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0043454875,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014161462500000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 8,
+    "risk_eur": 15.0965424337674,
+    "saving_eur": 0.009815975000000001,
+    "slice": "lohnwerk/eau/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004284404347826086,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014053213043478263,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 23,
+    "risk_eur": 15.704409566517189,
+    "saving_eur": 0.009768808695652177,
+    "slice": "lohnwerk/elster/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0042867,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0140601,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 10,
+    "risk_eur": 31.792964317236162,
+    "saving_eur": 0.009773400000000002,
+    "slice": "lohnwerk/elster/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0025396,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0077103,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 18,
+    "risk_eur": 7.7998607996287985,
+    "saving_eur": 0.0051707,
+    "slice": "lohnwerk/journal_crash/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002505042857142858,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.008157985714285713,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 7,
+    "risk_eur": 16.65455746367239,
+    "saving_eur": 0.005652942857142856,
+    "slice": "lohnwerk/journal_crash/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004796300000000001,
+     "reply": 0.8571428571428571,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.015674614285714285,
+     "reply": 0.8571428571428571,
+     "wrong": 0.0
+    },
+    "n": 7,
+    "risk_eur": 41.63639365918097,
+    "saving_eur": 0.010878314285714286,
+    "slice": "lohnwerk/payroll/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.00434942,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014248259999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 5,
+    "risk_eur": 52.46566791510612,
+    "saving_eur": 0.009898839999999999,
+    "slice": "lohnwerk/payroll/en"
+   }
+  ],
+  "platform_no_repair": [
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023516,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007654799999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 3.780218132753645,
+    "saving_eur": 0.005303199999999999,
+    "slice": "kontora/bank_sync/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023526999999999997,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007658099999999998,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 24,
+    "risk_eur": 6.04640009591751,
+    "saving_eur": 0.005305399999999998,
+    "slice": "kontora/bank_sync/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023434700000000003,
+     "reply": 0.975,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.00763041,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 3.835218132753645,
+    "saving_eur": 0.0052869399999999995,
+    "slice": "kontora/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002342011111111111,
+     "reply": 0.9444444444444444,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007626033333333331,
+     "reply": 0.9444444444444444,
+     "wrong": 0.0
+    },
+    "n": 18,
+    "risk_eur": 7.7998607996287985,
+    "saving_eur": 0.005284022222222221,
+    "slice": "kontora/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.00448198,
+     "reply": 0.9,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014650664999999998,
+     "reply": 0.925,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 9.593545331884114,
+    "saving_eur": 0.010168684999999998,
+    "slice": "kontora/datev/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004478190000000002,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01463457,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 20,
+    "risk_eur": 17.780833509625555,
+    "saving_eur": 0.010156379999999998,
+    "slice": "kontora/datev/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0044206950000000005,
+     "reply": 0.65,
+     "wrong": 0.125
+    },
+    "incumbent": {
+     "eur": 0.014462085000000003,
+     "reply": 0.65,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 14.096116308238724,
+    "saving_eur": 0.010041390000000002,
+    "slice": "kontora/numbering/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004412007692307692,
+     "reply": 0.6538461538461539,
+     "wrong": 0.07692307692307693
+    },
+    "incumbent": {
+     "eur": 0.014436023076923078,
+     "reply": 0.6538461538461539,
+     "wrong": 0.0
+    },
+    "n": 26,
+    "risk_eur": 12.438246967591613,
+    "saving_eur": 0.010024015384615385,
+    "slice": "kontora/numbering/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023789500000000003,
+     "reply": 0.975,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.007736850000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 6.364110221869104,
+    "saving_eur": 0.0053579000000000005,
+    "slice": "kontora/pdf_missing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002371981818181818,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0077159454545454535,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "n": 22,
+    "risk_eur": 6.5361933769684395,
+    "saving_eur": 0.005343963636363636,
+    "slice": "kontora/pdf_missing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0033515575,
+     "reply": 0.9,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.011114032499999999,
+     "reply": 0.95,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 15.745275554672757,
+    "saving_eur": 0.007762475,
+    "slice": "kontora/xrechnung/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0038818410256410262,
+     "reply": 0.9230769230769231,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0126636,
+     "reply": 0.9487179487179487,
+     "wrong": 0.0
+    },
+    "n": 39,
+    "risk_eur": 9.733643907008965,
+    "saving_eur": 0.008781758974358974,
+    "slice": "kontora/xrechnung/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023078625000000005,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0075235875,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 16,
+    "risk_eur": 8.634534714493622,
+    "saving_eur": 0.005215724999999999,
+    "slice": "lohnwerk/bav/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023030999999999998,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007509299999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 5,
+    "risk_eur": 20.986267166042445,
+    "saving_eur": 0.005206199999999999,
+    "slice": "lohnwerk/bav/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002297973684210527,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074939210526315785,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 19,
+    "risk_eur": 7.440247860725877,
+    "saving_eur": 0.005195947368421052,
+    "slice": "lohnwerk/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022914,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074742,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 12,
+    "risk_eur": 10.985731401808081,
+    "saving_eur": 0.0051828,
+    "slice": "lohnwerk/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.003455305128205127,
+     "reply": 0.6153846153846154,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01132060769230769,
+     "reply": 0.6923076923076923,
+     "wrong": 0.0
+    },
+    "n": 39,
+    "risk_eur": 4.310893460239483,
+    "saving_eur": 0.007865302564102563,
+    "slice": "lohnwerk/eau/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0035778375,
+     "reply": 0.5,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0117085125,
+     "reply": 0.5,
+     "wrong": 0.0
+    },
+    "n": 8,
+    "risk_eur": 15.0965424337674,
+    "saving_eur": 0.008130675,
+    "slice": "lohnwerk/eau/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0043144043478260865,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01414321304347826,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 23,
+    "risk_eur": 15.704409566517189,
+    "saving_eur": 0.009828808695652173,
+    "slice": "lohnwerk/elster/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004316700000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014150099999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 10,
+    "risk_eur": 31.792964317236162,
+    "saving_eur": 0.009833399999999999,
+    "slice": "lohnwerk/elster/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022915444444444447,
+     "reply": 0.8333333333333334,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007474633333333334,
+     "reply": 0.9444444444444444,
+     "wrong": 0.0
+    },
+    "n": 18,
+    "risk_eur": 8.044305244073243,
+    "saving_eur": 0.0051830888888888885,
+    "slice": "lohnwerk/journal_crash/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022939142857142858,
+     "reply": 0.8571428571428571,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007481742857142857,
+     "reply": 0.8571428571428571,
+     "wrong": 0.0
+    },
+    "n": 7,
+    "risk_eur": 16.65455746367239,
+    "saving_eur": 0.005187828571428571,
+    "slice": "lohnwerk/journal_crash/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004389016666666667,
+     "reply": 0.8611111111111112,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014377466666666665,
+     "reply": 0.9166666666666666,
+     "wrong": 0.0
+    },
+    "n": 36,
+    "risk_eur": 10.745386230695356,
+    "saving_eur": 0.009988449999999998,
+    "slice": "lohnwerk/payroll/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004389513333333333,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.01436854,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 15,
+    "risk_eur": 22.806620839363237,
+    "saving_eur": 0.009979026666666668,
+    "slice": "lohnwerk/payroll/en"
+   }
+  ],
+  "platform_with_shadow": [
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023516,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007654799999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 3.780218132753645,
+    "saving_eur": 0.005303199999999999,
+    "slice": "kontora/bank_sync/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023522521739130432,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.00765675652173913,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 23,
+    "risk_eur": 6.281763826606875,
+    "saving_eur": 0.005304504347826087,
+    "slice": "kontora/bank_sync/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023835075,
+     "reply": 1.0,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.00763041,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 6.254110221869103,
+    "saving_eur": 0.005246902499999999,
+    "slice": "kontora/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023408882352941177,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007622664705882352,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 17,
+    "risk_eur": 8.196001950268162,
+    "saving_eur": 0.005281776470588234,
+    "slice": "kontora/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004649625,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.015051690000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 9.450545331884113,
+    "saving_eur": 0.010402065000000002,
+    "slice": "kontora/datev/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004105934782608697,
+     "reply": 1.0,
+     "wrong": 0.17391304347826086
+    },
+    "incumbent": {
+     "eur": 0.01341345652173913,
+     "reply": 1.0,
+     "wrong": 0.17391304347826086
+    },
+    "n": 23,
+    "risk_eur": 24.216976083921118,
+    "saving_eur": 0.009307521739130433,
+    "slice": "kontora/datev/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.005241615,
+     "reply": 0.875,
+     "wrong": 0.15
+    },
+    "incumbent": {
+     "eur": 0.016793040000000002,
+     "reply": 0.925,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 16.147054292802792,
+    "saving_eur": 0.011551425000000002,
+    "slice": "kontora/numbering/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.005074661538461538,
+     "reply": 0.9615384615384616,
+     "wrong": 0.07692307692307693
+    },
+    "incumbent": {
+     "eur": 0.016539369230769232,
+     "reply": 0.9615384615384616,
+     "wrong": 0.0
+    },
+    "n": 26,
+    "risk_eur": 12.438246967591613,
+    "saving_eur": 0.011464707692307695,
+    "slice": "kontora/numbering/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0024204400000000003,
+     "reply": 1.0,
+     "wrong": 0.05
+    },
+    "incumbent": {
+     "eur": 0.007737000000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 8.39803697819635,
+    "saving_eur": 0.0053165600000000006,
+    "slice": "kontora/pdf_missing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0028204,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.009139881818181818,
+     "reply": 0.8636363636363636,
+     "wrong": 0.0
+    },
+    "n": 22,
+    "risk_eur": 6.5361933769684395,
+    "saving_eur": 0.006319481818181818,
+    "slice": "kontora/pdf_missing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0036671825000000003,
+     "reply": 0.925,
+     "wrong": 0.025
+    },
+    "incumbent": {
+     "eur": 0.0115361325,
+     "reply": 0.975,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 15.745275554672757,
+    "saving_eur": 0.00786895,
+    "slice": "kontora/xrechnung/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0040172775,
+     "reply": 0.95,
+     "wrong": 0.05
+    },
+    "incumbent": {
+     "eur": 0.012783862499999998,
+     "reply": 0.975,
+     "wrong": 0.05
+    },
+    "n": 40,
+    "risk_eur": 13.638092445490873,
+    "saving_eur": 0.008766584999999997,
+    "slice": "kontora/xrechnung/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002308046666666667,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.00752414,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 15,
+    "risk_eur": 9.122648335745295,
+    "saving_eur": 0.005216093333333333,
+    "slice": "lohnwerk/bav/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0023030999999999998,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007509299999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 5,
+    "risk_eur": 20.986267166042445,
+    "saving_eur": 0.005206199999999999,
+    "slice": "lohnwerk/bav/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002297973684210527,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074939210526315785,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 19,
+    "risk_eur": 7.440247860725877,
+    "saving_eur": 0.005195947368421052,
+    "slice": "lohnwerk/billing/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0022914,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0074742,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 12,
+    "risk_eur": 10.985731401808081,
+    "saving_eur": 0.0051828,
+    "slice": "lohnwerk/billing/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.00445262,
+     "reply": 0.85,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.013707705,
+     "reply": 0.925,
+     "wrong": 0.0
+    },
+    "n": 40,
+    "risk_eur": 4.209218132753645,
+    "saving_eur": 0.009255085,
+    "slice": "lohnwerk/eau/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004401612500000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.0143298375,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 8,
+    "risk_eur": 15.0965424337674,
+    "saving_eur": 0.009928224999999999,
+    "slice": "lohnwerk/eau/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004314814285714286,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014144442857142857,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 21,
+    "risk_eur": 17.03025800351209,
+    "saving_eur": 0.009829628571428571,
+    "slice": "lohnwerk/elster/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004316700000000001,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014150099999999999,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 10,
+    "risk_eur": 31.792964317236162,
+    "saving_eur": 0.009833399999999999,
+    "slice": "lohnwerk/elster/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.002572864705882353,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.007774888235294118,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 17,
+    "risk_eur": 8.196001950268162,
+    "saving_eur": 0.005202023529411765,
+    "slice": "lohnwerk/journal_crash/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0025609166666666666,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.00833275,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 6,
+    "risk_eur": 18.57116553120972,
+    "saving_eur": 0.005771833333333334,
+    "slice": "lohnwerk/journal_crash/en"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.004648480555555556,
+     "reply": 0.9444444444444444,
+     "wrong": 0.027777777777777776
+    },
+    "incumbent": {
+     "eur": 0.014759650000000001,
+     "reply": 0.9722222222222222,
+     "wrong": 0.027777777777777776
+    },
+    "n": 36,
+    "risk_eur": 13.237098107695463,
+    "saving_eur": 0.010111169444444445,
+    "slice": "lohnwerk/payroll/de"
+   },
+   {
+    "accept": false,
+    "candidate": {
+     "eur": 0.0043899285714285715,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "incumbent": {
+     "eur": 0.014369785714285713,
+     "reply": 1.0,
+     "wrong": 0.0
+    },
+    "n": 14,
+    "risk_eur": 24.173137762438877,
+    "saving_eur": 0.009979857142857141,
+    "slice": "lohnwerk/payroll/en"
+   }
+  ]
+ },
+ "live": {
+  "platform_with_shadow": {
+   "kontora/bank_sync/de": 1,
+   "kontora/bank_sync/en": 3,
+   "kontora/billing/de": 5,
+   "kontora/billing/en": 4,
+   "kontora/datev/de": 3,
+   "kontora/numbering/de": 6,
+   "kontora/numbering/en": 3,
+   "kontora/pdf_missing/de": 5,
+   "kontora/pdf_missing/en": 5,
+   "kontora/xrechnung/de": 2,
+   "lohnwerk/bav/de": 7,
+   "lohnwerk/bav/en": 10,
+   "lohnwerk/billing/de": 6,
+   "lohnwerk/billing/en": 7,
+   "lohnwerk/eau/de": 5,
+   "lohnwerk/eau/en": 8,
+   "lohnwerk/elster/de": 6,
+   "lohnwerk/elster/en": 8,
+   "lohnwerk/journal_crash/de": 6,
+   "lohnwerk/journal_crash/en": 9,
+   "lohnwerk/payroll/de": 7,
+   "lohnwerk/payroll/en": 6
+  }
+ },
+ "products": {
+  "people_only": {
+   "kontora": {
+    "auto": 0.0,
+    "correct": 0.9731481481481481,
+    "n": 1080,
+    "staff_min": 9.774074074074074,
+    "wrong": 29
+   },
+   "lohnwerk": {
+    "auto": 0.0,
+    "correct": 0.9517857142857142,
+    "n": 560,
+    "staff_min": 12.764285714285714,
+    "wrong": 27
+   }
+  },
+  "platform": {
+   "kontora": {
+    "auto": 0.9833333333333333,
+    "correct": 0.9712962962962963,
+    "n": 1080,
+    "staff_min": 0.09421296296296296,
+    "wrong": 31
+   },
+   "lohnwerk": {
+    "auto": 0.9910714285714286,
+    "correct": 0.9928571428571429,
+    "n": 560,
+    "staff_min": 0.06383928571428571,
+    "wrong": 4
+   }
+  },
+  "platform_no_model_gate": {
+   "kontora": {
+    "auto": 0.9768518518518519,
+    "correct": 0.9537037037037037,
+    "n": 1080,
+    "staff_min": 0.12833333333333335,
+    "wrong": 50
+   },
+   "lohnwerk": {
+    "auto": 0.9803571428571428,
+    "correct": 0.9803571428571428,
+    "n": 560,
+    "staff_min": 0.14928571428571427,
+    "wrong": 11
+   }
+  },
+  "platform_no_proof": {
+   "kontora": {
+    "auto": 1.0,
+    "correct": 0.8981481481481481,
+    "n": 1080,
+    "staff_min": 0.0,
+    "wrong": 110
+   },
+   "lohnwerk": {
+    "auto": 1.0,
+    "correct": 0.9232142857142858,
+    "n": 560,
+    "staff_min": 0.0,
+    "wrong": 43
+   }
+  },
+  "platform_no_records": {
+   "kontora": {
+    "auto": 0.9851851851851852,
+    "correct": 0.937037037037037,
+    "n": 1080,
+    "staff_min": 0.08504629629629629,
+    "wrong": 68
+   },
+   "lohnwerk": {
+    "auto": 0.9928571428571429,
+    "correct": 0.7875,
+    "n": 560,
+    "staff_min": 0.05107142857142857,
+    "wrong": 119
+   }
+  },
+  "platform_no_repair": {
+   "kontora": {
+    "auto": 0.9222222222222223,
+    "correct": 0.975,
+    "n": 1080,
+    "staff_min": 0.4914351851851852,
+    "wrong": 27
+   },
+   "lohnwerk": {
+    "auto": 0.9303571428571429,
+    "correct": 0.9910714285714286,
+    "n": 560,
+    "staff_min": 0.6334821428571429,
+    "wrong": 5
+   }
+  },
+  "platform_with_shadow": {
+   "kontora": {
+    "auto": 0.6435185185185185,
+    "correct": 0.975925925925926,
+    "n": 1080,
+    "staff_min": 2.0533333333333332,
+    "wrong": 26
+   },
+   "lohnwerk": {
+    "auto": 0.6964285714285714,
+    "correct": 0.9821428571428571,
+    "n": 560,
+    "staff_min": 2.1233928571428575,
+    "wrong": 10
+   }
+  },
+  "rag_bot": {
+   "kontora": {
+    "auto": 1.0,
+    "correct": 0.32037037037037036,
+    "n": 1080,
+    "staff_min": 0.0,
+    "wrong": 734
+   },
+   "lohnwerk": {
+    "auto": 1.0,
+    "correct": 0.39285714285714285,
+    "n": 560,
+    "staff_min": 0.0,
+    "wrong": 340
+   }
+  },
+  "tenant_aware_bot": {
+   "kontora": {
+    "auto": 1.0,
+    "correct": 0.8712962962962963,
+    "n": 1080,
+    "staff_min": 0.0,
+    "wrong": 139
+   },
+   "lohnwerk": {
+    "auto": 1.0,
+    "correct": 0.7339285714285714,
+    "n": 560,
+    "staff_min": 0.0,
+    "wrong": 149
+   }
+  }
+ },
+ "seconds": 7.6,
+ "split": "heldout",
+ "weeks": 12,
+ "weeks_by_design": {
+  "people_only": {
+   "0": {
+    "auto": 0.0,
+    "correct": 1.0,
+    "n": 90,
+    "staff_min": 10.244444444444444,
+    "wrong": 0
+   },
+   "1": {
+    "auto": 0.0,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 9.411111111111111,
+    "wrong": 3
+   },
+   "10": {
+    "auto": 0.0,
+    "correct": 0.93125,
+    "n": 160,
+    "staff_min": 11.6625,
+    "wrong": 11
+   },
+   "11": {
+    "auto": 0.0,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 11.04375,
+    "wrong": 5
+   },
+   "2": {
+    "auto": 0.0,
+    "correct": 0.9888888888888889,
+    "n": 90,
+    "staff_min": 9.677777777777777,
+    "wrong": 1
+   },
+   "3": {
+    "auto": 0.0,
+    "correct": 0.9888888888888889,
+    "n": 90,
+    "staff_min": 9.366666666666667,
+    "wrong": 1
+   },
+   "4": {
+    "auto": 0.0,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 10.875,
+    "wrong": 6
+   },
+   "5": {
+    "auto": 0.0,
+    "correct": 0.95625,
+    "n": 160,
+    "staff_min": 11.2375,
+    "wrong": 7
+   },
+   "6": {
+    "auto": 0.0,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 10.625,
+    "wrong": 6
+   },
+   "7": {
+    "auto": 0.0,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 11.0875,
+    "wrong": 1
+   },
+   "8": {
+    "auto": 0.0,
+    "correct": 0.95,
+    "n": 160,
+    "staff_min": 11.3875,
+    "wrong": 8
+   },
+   "9": {
+    "auto": 0.0,
+    "correct": 0.95625,
+    "n": 160,
+    "staff_min": 10.9625,
+    "wrong": 7
+   }
+  },
+  "platform": {
+   "0": {
+    "auto": 0.9777777777777777,
+    "correct": 0.9333333333333333,
+    "n": 90,
+    "staff_min": 0.06111111111111111,
+    "wrong": 6
+   },
+   "1": {
+    "auto": 1.0,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 3
+   },
+   "10": {
+    "auto": 0.99375,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 0.044687500000000005,
+    "wrong": 6
+   },
+   "11": {
+    "auto": 0.9875,
+    "correct": 1.0,
+    "n": 160,
+    "staff_min": 0.034375,
+    "wrong": 0
+   },
+   "2": {
+    "auto": 0.9555555555555556,
+    "correct": 0.9777777777777777,
+    "n": 90,
+    "staff_min": 0.29944444444444446,
+    "wrong": 2
+   },
+   "3": {
+    "auto": 0.9777777777777777,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 0.14055555555555557,
+    "wrong": 3
+   },
+   "4": {
+    "auto": 0.96875,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 0.2234375,
+    "wrong": 1
+   },
+   "5": {
+    "auto": 0.975,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.16843750000000002,
+    "wrong": 3
+   },
+   "6": {
+    "auto": 0.99375,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 0.044687500000000005,
+    "wrong": 1
+   },
+   "7": {
+    "auto": 1.0,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 3
+   },
+   "8": {
+    "auto": 1.0,
+    "correct": 0.975,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 4
+   },
+   "9": {
+    "auto": 0.9875,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.061875,
+    "wrong": 3
+   }
+  },
+  "platform_no_model_gate": {
+   "0": {
+    "auto": 0.9777777777777777,
+    "correct": 0.9333333333333333,
+    "n": 90,
+    "staff_min": 0.06111111111111111,
+    "wrong": 6
+   },
+   "1": {
+    "auto": 1.0,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 3
+   },
+   "10": {
+    "auto": 0.98125,
+    "correct": 0.925,
+    "n": 160,
+    "staff_min": 0.16499999999999998,
+    "wrong": 12
+   },
+   "11": {
+    "auto": 0.96875,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 0.1409375,
+    "wrong": 6
+   },
+   "2": {
+    "auto": 0.9555555555555556,
+    "correct": 0.9777777777777777,
+    "n": 90,
+    "staff_min": 0.29944444444444446,
+    "wrong": 2
+   },
+   "3": {
+    "auto": 0.9777777777777777,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 0.14055555555555557,
+    "wrong": 3
+   },
+   "4": {
+    "auto": 0.96875,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 0.2234375,
+    "wrong": 1
+   },
+   "5": {
+    "auto": 0.975,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.16843750000000002,
+    "wrong": 3
+   },
+   "6": {
+    "auto": 0.99375,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 0.044687500000000005,
+    "wrong": 1
+   },
+   "7": {
+    "auto": 0.975,
+    "correct": 0.95,
+    "n": 160,
+    "staff_min": 0.15125000000000002,
+    "wrong": 8
+   },
+   "8": {
+    "auto": 0.975,
+    "correct": 0.94375,
+    "n": 160,
+    "staff_min": 0.15125000000000002,
+    "wrong": 9
+   },
+   "9": {
+    "auto": 0.9875,
+    "correct": 0.95625,
+    "n": 160,
+    "staff_min": 0.061875,
+    "wrong": 7
+   }
+  },
+  "platform_no_proof": {
+   "0": {
+    "auto": 1.0,
+    "correct": 0.8333333333333334,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 15
+   },
+   "1": {
+    "auto": 1.0,
+    "correct": 0.9,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 9
+   },
+   "10": {
+    "auto": 1.0,
+    "correct": 0.91875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 13
+   },
+   "11": {
+    "auto": 1.0,
+    "correct": 0.95,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 8
+   },
+   "2": {
+    "auto": 1.0,
+    "correct": 0.8222222222222222,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 16
+   },
+   "3": {
+    "auto": 1.0,
+    "correct": 0.8666666666666667,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 12
+   },
+   "4": {
+    "auto": 1.0,
+    "correct": 0.875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 20
+   },
+   "5": {
+    "auto": 1.0,
+    "correct": 0.86875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 21
+   },
+   "6": {
+    "auto": 1.0,
+    "correct": 0.9375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 10
+   },
+   "7": {
+    "auto": 1.0,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 6
+   },
+   "8": {
+    "auto": 1.0,
+    "correct": 0.9125,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 14
+   },
+   "9": {
+    "auto": 1.0,
+    "correct": 0.94375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 9
+   }
+  },
+  "platform_no_records": {
+   "0": {
+    "auto": 0.9888888888888889,
+    "correct": 0.9,
+    "n": 90,
+    "staff_min": 0.030555555555555555,
+    "wrong": 9
+   },
+   "1": {
+    "auto": 1.0,
+    "correct": 0.9333333333333333,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 6
+   },
+   "10": {
+    "auto": 0.99375,
+    "correct": 0.84375,
+    "n": 160,
+    "staff_min": 0.044687500000000005,
+    "wrong": 25
+   },
+   "11": {
+    "auto": 0.9875,
+    "correct": 0.89375,
+    "n": 160,
+    "staff_min": 0.034375,
+    "wrong": 17
+   },
+   "2": {
+    "auto": 0.9666666666666667,
+    "correct": 0.9444444444444444,
+    "n": 90,
+    "staff_min": 0.22,
+    "wrong": 5
+   },
+   "3": {
+    "auto": 0.9777777777777777,
+    "correct": 0.9222222222222223,
+    "n": 90,
+    "staff_min": 0.14055555555555557,
+    "wrong": 7
+   },
+   "4": {
+    "auto": 0.975,
+    "correct": 0.86875,
+    "n": 160,
+    "staff_min": 0.17875000000000002,
+    "wrong": 21
+   },
+   "5": {
+    "auto": 0.98125,
+    "correct": 0.89375,
+    "n": 160,
+    "staff_min": 0.12375,
+    "wrong": 17
+   },
+   "6": {
+    "auto": 0.9875,
+    "correct": 0.89375,
+    "n": 160,
+    "staff_min": 0.08937500000000001,
+    "wrong": 17
+   },
+   "7": {
+    "auto": 1.0,
+    "correct": 0.875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 20
+   },
+   "8": {
+    "auto": 1.0,
+    "correct": 0.85625,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 23
+   },
+   "9": {
+    "auto": 0.9875,
+    "correct": 0.875,
+    "n": 160,
+    "staff_min": 0.061875,
+    "wrong": 20
+   }
+  },
+  "platform_no_repair": {
+   "0": {
+    "auto": 0.8888888888888888,
+    "correct": 0.9444444444444444,
+    "n": 90,
+    "staff_min": 0.6477777777777778,
+    "wrong": 5
+   },
+   "1": {
+    "auto": 0.9222222222222223,
+    "correct": 0.9777777777777777,
+    "n": 90,
+    "staff_min": 0.44,
+    "wrong": 2
+   },
+   "10": {
+    "auto": 0.95625,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 0.31625,
+    "wrong": 6
+   },
+   "11": {
+    "auto": 0.95,
+    "correct": 1.0,
+    "n": 160,
+    "staff_min": 0.30593750000000003,
+    "wrong": 0
+   },
+   "2": {
+    "auto": 0.8444444444444444,
+    "correct": 0.9777777777777777,
+    "n": 90,
+    "staff_min": 1.093888888888889,
+    "wrong": 2
+   },
+   "3": {
+    "auto": 0.9,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 0.6966666666666667,
+    "wrong": 3
+   },
+   "4": {
+    "auto": 0.88125,
+    "correct": 0.9875,
+    "n": 160,
+    "staff_min": 0.8215625,
+    "wrong": 2
+   },
+   "5": {
+    "auto": 0.88125,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.81125,
+    "wrong": 3
+   },
+   "6": {
+    "auto": 0.94375,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 0.5190625000000001,
+    "wrong": 1
+   },
+   "7": {
+    "auto": 0.98125,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.2509375,
+    "wrong": 3
+   },
+   "8": {
+    "auto": 0.93125,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.515625,
+    "wrong": 3
+   },
+   "9": {
+    "auto": 0.95625,
+    "correct": 0.9875,
+    "n": 160,
+    "staff_min": 0.37468749999999995,
+    "wrong": 2
+   }
+  },
+  "platform_with_shadow": {
+   "0": {
+    "auto": 0.0,
+    "correct": 1.0,
+    "n": 90,
+    "staff_min": 5.634444444444443,
+    "wrong": 0
+   },
+   "1": {
+    "auto": 0.25555555555555554,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 4.228888888888889,
+    "wrong": 3
+   },
+   "10": {
+    "auto": 0.93125,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 0.4365625000000001,
+    "wrong": 5
+   },
+   "11": {
+    "auto": 0.90625,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 0.6153125,
+    "wrong": 1
+   },
+   "2": {
+    "auto": 0.3888888888888889,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 3.471111111111111,
+    "wrong": 3
+   },
+   "3": {
+    "auto": 0.4777777777777778,
+    "correct": 0.9888888888888889,
+    "n": 90,
+    "staff_min": 2.6644444444444444,
+    "wrong": 1
+   },
+   "4": {
+    "auto": 0.375,
+    "correct": 0.975,
+    "n": 160,
+    "staff_min": 4.063125,
+    "wrong": 4
+   },
+   "5": {
+    "auto": 0.58125,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 3.073125,
+    "wrong": 6
+   },
+   "6": {
+    "auto": 0.74375,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 1.6465625,
+    "wrong": 3
+   },
+   "7": {
+    "auto": 0.825,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 1.093125,
+    "wrong": 1
+   },
+   "8": {
+    "auto": 0.8625,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 0.9934375,
+    "wrong": 6
+   },
+   "9": {
+    "auto": 0.925,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.37125,
+    "wrong": 3
+   }
+  },
+  "rag_bot": {
+   "0": {
+    "auto": 1.0,
+    "correct": 0.3,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 63
+   },
+   "1": {
+    "auto": 1.0,
+    "correct": 0.37777777777777777,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 56
+   },
+   "10": {
+    "auto": 1.0,
+    "correct": 0.33125,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 107
+   },
+   "11": {
+    "auto": 1.0,
+    "correct": 0.475,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 84
+   },
+   "2": {
+    "auto": 1.0,
+    "correct": 0.3111111111111111,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 62
+   },
+   "3": {
+    "auto": 1.0,
+    "correct": 0.3333333333333333,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 60
+   },
+   "4": {
+    "auto": 1.0,
+    "correct": 0.34375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 105
+   },
+   "5": {
+    "auto": 1.0,
+    "correct": 0.31875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 109
+   },
+   "6": {
+    "auto": 1.0,
+    "correct": 0.3375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 106
+   },
+   "7": {
+    "auto": 1.0,
+    "correct": 0.325,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 108
+   },
+   "8": {
+    "auto": 1.0,
+    "correct": 0.34375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 105
+   },
+   "9": {
+    "auto": 1.0,
+    "correct": 0.31875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 109
+   }
+  },
+  "tenant_aware_bot": {
+   "0": {
+    "auto": 1.0,
+    "correct": 0.8111111111111111,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 17
+   },
+   "1": {
+    "auto": 1.0,
+    "correct": 0.8666666666666667,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 12
+   },
+   "10": {
+    "auto": 1.0,
+    "correct": 0.80625,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 31
+   },
+   "11": {
+    "auto": 1.0,
+    "correct": 0.85625,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 23
+   },
+   "2": {
+    "auto": 1.0,
+    "correct": 0.8,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 18
+   },
+   "3": {
+    "auto": 1.0,
+    "correct": 0.8333333333333334,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 15
+   },
+   "4": {
+    "auto": 1.0,
+    "correct": 0.76875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 37
+   },
+   "5": {
+    "auto": 1.0,
+    "correct": 0.79375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 33
+   },
+   "6": {
+    "auto": 1.0,
+    "correct": 0.84375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 25
+   },
+   "7": {
+    "auto": 1.0,
+    "correct": 0.85625,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 23
+   },
+   "8": {
+    "auto": 1.0,
+    "correct": 0.8125,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 30
+   },
+   "9": {
+    "auto": 1.0,
+    "correct": 0.85,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 24
+   }
+  }
+ }
+}

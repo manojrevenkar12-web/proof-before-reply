@@ -16,23 +16,23 @@ platform in the week its engagement starts.
 
 ![dashboard](docs/screens/overview.png)
 
-## Results (dev weeks)
+## Results (held-out weeks)
 
 12 weeks of tickets from two clients: Kontora, an accounting product (90 tickets a week from week 0), and
 Lohnwerk, a payroll product (70 a week from week 4); 1,640 tickets in all, 70% in German. Every
-design meets the same tickets and the same model slips. These are dev seeds, used to build and tune; the held-out seeds have not been run yet.
+design meets the same tickets and the same model slips. The held-out seeds were run once, after the claims and the dev results were locked.
 
 | Design | Correct | Wrong replies sent (legal / fiscal) | Answered by the agent | Handed to a person | Staff min / ticket | First answer within 1 h | Model € / ticket | Cost / ticket |
 |---|---|---|---|---|---|---|---|---|
-| Support team only | 95.9% | 68 (25) | 0.0% | 0 | 10.97 | 0.0% | €0.0000 | €12.64 |
-| Help-centre bot (RAG) | 35.7% | 1055 (634) | 100.0% | 0 | 0.00 | 100.0% | €0.0134 | €73.40 |
-| Tenant-aware bot, no proof | 83.2% | 276 (185) | 100.0% | 0 | 0.00 | 100.0% | €0.0113 | €20.26 |
-| Platform without the replay | 91.1% | 146 (55) | 100.0% | 0 | 0.00 | 100.0% | €0.0114 | €8.37 |
-| Platform, replay without records | 88.9% | 182 (164) | 98.8% | 20 | 0.09 | 98.8% | €0.0117 | €15.74 |
-| Platform without repair | 97.8% | 36 (24) | 92.9% | 116 | 0.55 | 92.9% | €0.0114 | €3.08 |
-| Platform, cheaper model everywhere | 97.1% | 47 (29) | 97.4% | 43 | 0.19 | 97.4% | €0.0080 | €3.47 |
-| Platform with a shadow period | 97.0% | 49 (23) | 74.8% | 21 | 1.61 | 74.8% | €0.0119 | €4.35 |
-| **Platform (all of it)** | 97.9% | 34 (21) | 98.5% | 25 | 0.10 | 98.5% | €0.0119 | €2.49 |
+| Support team only | 96.6% | 56 (27) | 0.0% | 0 | 10.80 | 0.0% | €0.0000 | €12.17 |
+| Help-centre bot (RAG) | 34.5% | 1074 (655) | 100.0% | 0 | 0.00 | 100.0% | €0.0136 | €75.25 |
+| Tenant-aware bot, no proof | 82.4% | 288 (189) | 100.0% | 0 | 0.00 | 100.0% | €0.0111 | €20.92 |
+| Platform without the replay | 90.7% | 153 (54) | 100.0% | 0 | 0.00 | 100.0% | €0.0113 | €8.57 |
+| Platform, replay without records | 88.6% | 187 (166) | 98.8% | 20 | 0.07 | 98.8% | €0.0116 | €16.02 |
+| Platform without repair | 98.0% | 32 (18) | 92.5% | 123 | 0.54 | 92.5% | €0.0113 | €2.60 |
+| Platform, cheaper model everywhere | 96.3% | 61 (28) | 97.8% | 36 | 0.14 | 97.8% | €0.0079 | €3.88 |
+| Platform with a shadow period | 97.8% | 36 (16) | 66.2% | 12 | 2.08 | 66.2% | €0.0118 | €3.87 |
+| **Platform (all of it)** | 97.9% | 35 (18) | 98.6% | 23 | 0.08 | 98.6% | €0.0118 | €2.35 |
 
 Cost per ticket counts staff time (€48 an hour), model tokens (cached context at a tenth of the price) and wrong
 replies (€60, or €150 when it touches e-invoicing, DATEV, payroll or ELSTER). Weights are in `configs/platform.yml`.
@@ -43,25 +43,25 @@ replies (€60, or €150 when it touches e-invoicing, DATEV, payroll or ELSTER)
 
 What the numbers say:
 
-- **As right as the support team, without its queue.** 97.9% correct against 95.9% for people alone; 34 wrong
-  replies against 68. Staff time falls from 11.0 to 0.10 minutes a ticket (99.1% less,
-  297 hours over the period), and 98.5% of tickets get their answer within the hour.
-- **The tenant is the first win.** A help-centre bot gets 35.7% right; reading the tenant's version, edition and
-  modules lifts the same model to 83.2%. Still 276 wrong replies, so it cannot run alone.
-- **The replay is what makes it safe.** Without it the same agent sends 146 wrong replies. With a replay that
+- **As right as the support team, without its queue.** 97.9% correct against 96.6% for people alone; 35 wrong
+  replies against 56. Staff time falls from 10.8 to 0.08 minutes a ticket (99.2% less,
+  293 hours over the period), and 98.6% of tickets get their answer within the hour.
+- **The tenant is the first win.** A help-centre bot gets 34.5% right; reading the tenant's version, edition and
+  modules lifts the same model to 82.4%. Still 288 wrong replies, so it cannot run alone.
+- **The replay is what makes it safe.** Without it the same agent sends 153 wrong replies. With a replay that
   cannot see the customer's records (a customer without a Leitweg-ID, an employee without a contribution group), a
-  sandbox of healthy stand-ins passes broken answers: 182 wrong replies.
+  sandbox of healthy stand-ins passes broken answers: 187 wrong replies.
 - **Repair keeps tickets off the queue.** The replay's error (a menu that moved in 12.0, a module that is off, a missing
-  record field) goes back to the model with the menu map; 91 replies were sent only after a repair.
-  Without it, 116 tickets end with a person instead of 25.
+  record field) goes back to the model with the menu map; 100 replies were sent only after a repair.
+  Without it, 123 tickets end with a person instead of 23.
 - **Evaluations decide in euros.** In week 7 a cheaper model arrives. Switched on everywhere it saves
-  €0.0039 a ticket and sends 13 more wrong replies. The gate replays each task type's evaluation set
+  €0.0039 a ticket and sends 26 more wrong replies. The gate replays each task type's evaluation set
   (tickets resolved before) with both models and accepts the cheaper one only where the saving covers the worst
   plausible extra wrong replies: it accepted 0 of 24 task types.
-- **The second client is live on day one.** On the shared platform 98.9% of Lohnwerk's tickets in its first four
-  weeks were answered by the agent; with a shadow period it was 22.9%.
-- **Cost.** €2.49 per ticket against €12.64 with people alone (80.3% less). Prompt caching serves
-  44.7% of input tokens from cache; model spend is €0.0119 a ticket.
+- **The second client is live on day one.** On the shared platform 98.6% of Lohnwerk's tickets in its first four
+  weeks were answered by the agent; with a shadow period it was 41.8%.
+- **Cost.** €2.35 per ticket against €12.17 with people alone (80.7% less). Prompt caching serves
+  44.6% of input tokens from cache; model spend is €0.0118 a ticket.
 
 ### Pre-registered claims: 11 of 11 hold
 
@@ -83,11 +83,14 @@ What the numbers say:
 
 ### Limits (measured, not hidden)
 
-- **A replay proves steps, not intent.** 33 wrong replies passed it: a transposed digit in a Leitweg-ID
+- **A replay proves steps, not intent.** 35 wrong replies passed it: a transposed digit in a Leitweg-ID
   that the product accepts, a billing ticket misread as a how-to whose steps happen to run. Nothing in a sandbox can
   catch those; sampling replies for review can.
-- **A shadow period costs more than it saves here:** 1.50 extra staff minutes a ticket and 49 wrong
-  answers against 34, because people get 4% wrong too. A pilot can still be the client's choice.
+- **A shadow period costs more than it saves here:** 1.99 extra staff minutes a ticket and 36 wrong
+  answers against 35, because people get 4% wrong too. A pilot can still be the client's choice.
+- **Repair trades a few wrong replies for far fewer hand-offs.** Without it: 32 wrong replies and 123
+  hand-offs; with it: 35 and 23. A repaired draft passes the replay but can still carry a slip the
+  replay cannot see.
 - **Some tickets still need people:** real defects (LW-900 in Lohnwerk 2027.1 is unknown to the help centre), features
   outside the edition, and drafts that fail the replay twice.
 - **What is simulated:** the two products, their tenants and tickets, the people and the models (Claude-class
@@ -98,46 +101,46 @@ What the numbers say:
 
 | Task type | Tickets | By the agent | Correct | Wrong replies |
 |---|---|---|---|---|
-| bank sync | 154 | 99.4% | 99.4% | 1 |
-| bav | 62 | 100.0% | 100.0% | 0 |
-| billing | 203 | 99.5% | 98.0% | 4 |
-| datev | 220 | 99.5% | 97.3% | 6 |
-| eau | 127 | 98.4% | 97.6% | 3 |
-| elster | 100 | 100.0% | 95.0% | 5 |
-| journal crash | 71 | 98.6% | 100.0% | 0 |
-| numbering | 164 | 95.7% | 97.6% | 4 |
-| payroll | 141 | 99.3% | 97.2% | 4 |
-| pdf missing | 136 | 94.9% | 99.3% | 1 |
-| xrechnung | 262 | 98.5% | 97.7% | 6 |
+| bank sync | 131 | 100.0% | 100.0% | 0 |
+| bav | 55 | 100.0% | 100.0% | 0 |
+| billing | 199 | 99.5% | 98.0% | 4 |
+| datev | 215 | 99.5% | 95.3% | 10 |
+| eau | 120 | 96.7% | 98.3% | 2 |
+| elster | 96 | 100.0% | 100.0% | 0 |
+| journal crash | 76 | 100.0% | 100.0% | 0 |
+| numbering | 178 | 96.6% | 94.9% | 9 |
+| payroll | 140 | 99.3% | 99.3% | 1 |
+| pdf missing | 124 | 97.6% | 98.4% | 2 |
+| xrechnung | 306 | 97.7% | 97.7% | 7 |
 
 ### The model gate, task type by task type
 
 | Task type | Eval cases | Wrong rate, incumbent → candidate | Reply rate | Saving / ticket | Risk / ticket | Decision |
 |---|---|---|---|---|---|---|
 | `kontora/bank_sync/de` | 40 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0053 | €3.78 | keep the incumbent |
-| `kontora/bank_sync/en` | 23 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0054 | €6.28 | keep the incumbent |
-| `kontora/billing/de` | 40 | 0.00 → 0.00 | 1.00 → 0.97 | €0.0052 | €3.84 | keep the incumbent |
-| `kontora/billing/en` | 28 | 0.00 → 0.00 | 0.96 → 0.96 | €0.0056 | €5.26 | keep the incumbent |
-| `kontora/datev/de` | 40 | 0.00 → 0.03 | 1.00 → 0.97 | €0.0104 | €15.78 | keep the incumbent |
-| `kontora/datev/en` | 38 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0104 | €9.92 | keep the incumbent |
-| `kontora/numbering/de` | 40 | 0.00 → 0.20 | 0.93 → 0.93 | €0.0113 | €19.26 | keep the incumbent |
-| `kontora/numbering/en` | 19 | 0.00 → 0.00 | 0.89 → 0.84 | €0.0113 | €7.74 | keep the incumbent |
-| `kontora/pdf_missing/de` | 40 | 0.00 → 0.00 | 0.85 → 0.80 | €0.0063 | €4.00 | keep the incumbent |
-| `kontora/pdf_missing/en` | 29 | 0.00 → 0.00 | 1.00 → 0.97 | €0.0052 | €5.24 | keep the incumbent |
-| `kontora/xrechnung/de` | 40 | 0.00 → 0.00 | 0.97 → 0.88 | €0.0091 | €9.67 | keep the incumbent |
-| `kontora/xrechnung/en` | 40 | 0.00 → 0.00 | 0.95 → 0.95 | €0.0091 | €9.45 | keep the incumbent |
+| `kontora/bank_sync/en` | 24 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0053 | €6.05 | keep the incumbent |
+| `kontora/billing/de` | 40 | 0.00 → 0.03 | 1.00 → 1.00 | €0.0052 | €6.25 | keep the incumbent |
+| `kontora/billing/en` | 17 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0053 | €8.20 | keep the incumbent |
+| `kontora/datev/de` | 40 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0104 | €9.45 | keep the incumbent |
+| `kontora/datev/en` | 20 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0102 | €17.78 | keep the incumbent |
+| `kontora/numbering/de` | 40 | 0.00 → 0.15 | 0.93 → 0.88 | €0.0116 | €16.15 | keep the incumbent |
+| `kontora/numbering/en` | 26 | 0.00 → 0.08 | 0.96 → 0.96 | €0.0115 | €12.44 | keep the incumbent |
+| `kontora/pdf_missing/de` | 40 | 0.00 → 0.05 | 1.00 → 1.00 | €0.0053 | €8.40 | keep the incumbent |
+| `kontora/pdf_missing/en` | 22 | 0.00 → 0.00 | 0.86 → 0.86 | €0.0063 | €6.54 | keep the incumbent |
+| `kontora/xrechnung/de` | 40 | 0.00 → 0.03 | 0.97 → 0.93 | €0.0079 | €15.75 | keep the incumbent |
+| `kontora/xrechnung/en` | 39 | 0.00 → 0.00 | 0.97 → 0.95 | €0.0090 | €9.73 | keep the incumbent |
 | `lohnwerk/bav/de` | 16 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €8.63 | keep the incumbent |
-| `lohnwerk/bav/en` | 2 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €34.41 | keep the incumbent |
-| `lohnwerk/billing/de` | 21 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €6.81 | keep the incumbent |
-| `lohnwerk/billing/en` | 5 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €20.99 | keep the incumbent |
-| `lohnwerk/eau/de` | 37 | 0.00 → 0.03 | 0.95 → 0.84 | €0.0101 | €7.34 | keep the incumbent |
-| `lohnwerk/eau/en` | 9 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0091 | €13.81 | keep the incumbent |
-| `lohnwerk/elster/de` | 29 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0099 | €12.73 | keep the incumbent |
-| `lohnwerk/elster/en` | 9 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0098 | €34.51 | keep the incumbent |
-| `lohnwerk/journal_crash/de` | 19 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0059 | €7.44 | keep the incumbent |
-| `lohnwerk/journal_crash/en` | 6 | 0.00 → 0.00 | 0.83 → 0.83 | €0.0067 | €18.57 | keep the incumbent |
-| `lohnwerk/payroll/de` | 40 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0100 | €9.45 | keep the incumbent |
-| `lohnwerk/payroll/en` | 7 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0100 | €41.64 | keep the incumbent |
+| `lohnwerk/bav/en` | 5 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €20.99 | keep the incumbent |
+| `lohnwerk/billing/de` | 19 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €7.44 | keep the incumbent |
+| `lohnwerk/billing/en` | 12 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €10.99 | keep the incumbent |
+| `lohnwerk/eau/de` | 40 | 0.00 → 0.00 | 0.93 → 0.85 | €0.0093 | €4.21 | keep the incumbent |
+| `lohnwerk/eau/en` | 8 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0099 | €15.10 | keep the incumbent |
+| `lohnwerk/elster/de` | 23 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0098 | €15.70 | keep the incumbent |
+| `lohnwerk/elster/en` | 10 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0098 | €31.79 | keep the incumbent |
+| `lohnwerk/journal_crash/de` | 18 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0052 | €7.80 | keep the incumbent |
+| `lohnwerk/journal_crash/en` | 7 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0057 | €16.65 | keep the incumbent |
+| `lohnwerk/payroll/de` | 36 | 0.00 → 0.00 | 0.97 → 0.94 | €0.0102 | €10.59 | keep the incumbent |
+| `lohnwerk/payroll/en` | 15 | 0.00 → 0.00 | 1.00 → 1.00 | €0.0100 | €22.81 | keep the incumbent |
 
 ## How it works
 
@@ -182,7 +185,7 @@ facts ─► capability tool          known issue ─► release notes          
 ```bash
 pip install -e ".[dev]"
 pytest -q                        # engines, retrieval, replay, pipeline, gates, service
-pbr dev && pbr claims            # every design over the dev weeks (7.1 s here)
+pbr dev && pbr claims            # every design over the dev weeks (7.6 s here)
 pbr readme && pbr export         # regenerate this README, the charts and the dashboard data
 pbr serve                        # the service on :8080
 cd dashboard && npm ci && npm run dev

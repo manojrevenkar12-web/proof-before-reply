@@ -70,6 +70,9 @@ What the numbers say:
   catch those; sampling replies for review can.
 - **A shadow period costs more than it saves here:** {{shadow_min}} extra staff minutes a ticket and {{w_sh}} wrong
   answers against {{w_l}}, because people get 4% wrong too. A pilot can still be the client's choice.
+- **Repair trades a few wrong replies for far fewer hand-offs.** Without it: {{w_nrep}} wrong replies and {{ho_nr}}
+  hand-offs; with it: {{w_l}} and {{handoffs}}. A repaired draft passes the replay but can still carry a slip the
+  replay cannot see.
 - **Some tickets still need people:** real defects (LW-900 in Lohnwerk 2027.1 is unknown to the help centre), features
   outside the edition, and drafts that fail the replay twice.
 - **What is simulated:** the two products, their tenants and tickets, the people and the models (Claude-class
