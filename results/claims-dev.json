@@ -1,0 +1,196 @@
+{
+ "claims": [
+  {
+   "checks": [
+    {
+     "lhs": 0.9793,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.correct",
+     "rhs": 0.9585
+    },
+    {
+     "lhs": 0.1023,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform.staff_min",
+     "rhs": 0.5487
+    }
+   ],
+   "holds": true,
+   "id": "as_right_as_people_for_a_fraction_of_the_time",
+   "text": "The platform answers at least as many tickets correctly as the support team alone, with under 5% of its staff minutes per ticket."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 4.2941,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.wrong_ratio_without_proof",
+     "rhs": 3.0
+    }
+   ],
+   "holds": true,
+   "id": "proof_is_what_makes_replies_safe",
+   "text": "Without the replay in the customer's tenant, the same agent sends at least three times as many wrong replies."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 5.3529,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.wrong_ratio_without_records",
+     "rhs": 3.0
+    }
+   ],
+   "holds": true,
+   "id": "a_proof_without_records_is_false_comfort",
+   "text": "Proving in a sandbox without the customer's records lets record-level mistakes through; wrong replies rise at least threefold."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.8317,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.tenant_aware_bot.correct",
+     "rhs": 0.6567
+    }
+   ],
+   "holds": true,
+   "id": "the_tenant_beats_the_help_centre",
+   "text": "Knowing the tenant's version, edition and modules raises a plain agent's correct answers by at least 30 points over a help-centre bot."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 4.64,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.handoff_ratio_without_repair",
+     "rhs": 3.0
+    }
+   ],
+   "holds": true,
+   "id": "repair_keeps_tickets_off_the_queue",
+   "text": "Without feeding the failed replay back to the model, at least three times as many tickets end with a person."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.0039,
+     "ok": true,
+     "op": "<",
+     "path": "derived.saving_ungated_model_eur",
+     "rhs": 0.01
+    },
+    {
+     "lhs": 13.0,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.extra_wrong_ungated_model",
+     "rhs": 8.0
+    },
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "derived.gate_accepted",
+     "rhs": 2.0
+    }
+   ],
+   "holds": true,
+   "id": "the_model_gate_decides_in_euros",
+   "text": "Switching to the cheaper model everywhere saves under one cent a ticket and sends at least 8 more wrong replies; the gate, deciding in euros, keeps the incumbent on all but at most two task types."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.9893,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.client2_first4_auto",
+     "rhs": 0.9
+    },
+    {
+     "lhs": 0.2286,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform_with_shadow.client2_first4_auto",
+     "rhs": 0.5
+    }
+   ],
+   "holds": true,
+   "id": "the_second_client_is_live_on_day_one",
+   "text": "On the shared platform the second client's tickets are at least 90% answered by the agent in its first four weeks, against at most half with a shadow period."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.803,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.cost_cut_vs_people",
+     "rhs": 0.6
+    }
+   ],
+   "holds": true,
+   "id": "cheaper_per_ticket_than_people",
+   "text": "Counting staff time, model tokens and the cost of wrong replies, a ticket costs at least 60% less than with people alone."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 33.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.wrong_by_agent",
+     "rhs": 15.0
+    }
+   ],
+   "holds": true,
+   "id": "limit_proof_checks_steps_not_intent",
+   "text": "Limit: a replay proves the steps work, not that they answer the question; at least 15 wrong replies passed it (a transposed digit, a misread request)."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 1.5045,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.shadow_extra_staff_min",
+     "rhs": 1.0
+    },
+    {
+     "lhs": 49.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform_with_shadow.wrong_sent",
+     "rhs": 34.0
+    }
+   ],
+   "holds": true,
+   "id": "limit_shadow_mode_costs_more_than_it_saves",
+   "text": "Limit: a shadow period before go-live costs at least a staff minute per ticket and does not reduce wrong answers, because people err too."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 25.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.handoffs",
+     "rhs": 16.4
+    }
+   ],
+   "holds": true,
+   "id": "limit_some_tickets_still_need_people",
+   "text": "Limit: at least 1% of tickets still end with a person (defects, editions, failed proofs)."
+  }
+ ],
+ "held": 11,
+ "split": "dev",
+ "total": 11
+}

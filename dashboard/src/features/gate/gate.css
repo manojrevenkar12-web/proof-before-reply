@@ -1,0 +1,8 @@
+.gate-wrap { overflow-x: auto; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r3); }
+.gate { border-collapse: collapse; width: 100%; font-size: var(--t-sm); font-variant-numeric: tabular-nums; }
+.gate th, .gate td { text-align: left; padding: var(--s2) var(--s4); border-bottom: 1px solid var(--line-soft); white-space: nowrap; }
+.gate thead th { color: var(--muted); font-weight: 600; }
+.gate tbody th { font-weight: 400; }
+.gate .worse { color: var(--fail); font-weight: 600; }
+.gate .keep { color: var(--muted); }
+.gate .take { color: var(--proof); font-weight: 600; }

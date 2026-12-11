@@ -1,0 +1,67 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -c constraints.txt -e ".[dev]"
+      - run: ruff check src tests
+      - name: Tests (product engines, retrieval, replay, pipeline, gates, service, study discipline)
+        run: pytest -q
+      - name: The platform never imports the truth
+        run: |
+          ! grep -rnE "^\s*(from|import) pbr\.(world\.(tickets|score)|sim)" src/pbr/platform src/pbr/clients
+      - name: Pre-registered claims hold on the committed results
+        run: pbr claims
+      - name: README, charts and dashboard data are generated, not edited
+        run: |
+          pbr readme && pbr export
+          git diff --exit-code README.md docs/charts/ dashboard/public/data/
+      - name: Rerunning the dev weeks here gives the same numbers and verdicts
+        run: |
+          cp results/dev.json /tmp/dev.json
+          pbr dev
+          pbr reproduce /tmp/dev.json
+
+  service:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The service builds, runs as non-root, answers a ticket with its replay and queues a defect
+        run: |
+          docker build -t pbr:ci .
+          docker run -d -p 8080:8080 --name api pbr:ci
+          for i in $(seq 1 60); do curl -sf localhost:8080/readyz && break; sleep 2; done || true
+          curl -sf localhost:8080/readyz || { docker logs api; exit 1; }
+          test "$(docker exec api id -u)" = "10001"
+          id=$(curl -sf localhost:8080/v1/tickets -H 'content-type: application/json' -d '{"demo": {"week": 3, "index": 0}}' | jq -r .id)
+          curl -sf localhost:8080/v1/tickets/$id | jq -e '(.status == "replied" or .status == "handed_off") and (.trace | map(select(.step == "check")) | length) >= 1'
+          curl -sf localhost:8080/metrics | grep -q pbr_tickets_total
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8080/v1/tickets -H 'content-type: application/json' -d '{"backend": "anthropic"}')" = 422
+
+  infra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+      - name: The Helm chart lints and renders, with egress locked down
+        run: |
+          helm lint deploy/helm/pbr
+          helm template pbr deploy/helm/pbr > /tmp/rendered.yaml
+          grep -q "kind: NetworkPolicy" /tmp/rendered.yaml && grep -q "runAsNonRoot: true" /tmp/rendered.yaml
+
+  dashboard:
+    runs-on: ubuntu-latest
+    defaults:
+      run: { working-directory: dashboard }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm, cache-dependency-path: dashboard/package-lock.json }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

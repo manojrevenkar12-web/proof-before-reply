@@ -1,0 +1,10 @@
+.ticket { margin: 0 0 var(--s5); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r3); padding: var(--s4) var(--s5); }
+.ticket blockquote { margin: 0 0 var(--s3); font-size: var(--t-lg); font-stretch: var(--narrow); line-height: 1.3; }
+.ticket figcaption { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); color: var(--muted); font-size: var(--t-xs); font-family: var(--mono); }
+.cases-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s6); }
+.cases-col h3 { font-size: var(--t-md); margin: 0 0 var(--s3); display: flex; gap: var(--s3); align-items: baseline; }
+.verdict { font-size: var(--t-xs); font-weight: 600; padding: 1px var(--s2); border-radius: var(--r1); }
+.verdict.right { color: var(--proof); background: var(--proof-soft); }
+.verdict.wrong { color: var(--fail); background: var(--fail-soft); }
+.why { color: var(--muted); font-size: var(--t-sm); max-width: var(--measure); margin: 0 0 var(--s5); }
+@media (max-width: 880px) { .cases-grid { grid-template-columns: 1fr; } }

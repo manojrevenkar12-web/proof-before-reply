@@ -1,0 +1,2936 @@
+{
+ "split": "dev",
+ "weeks": 12,
+ "lead": "platform",
+ "clients": {
+  "kontora": {
+   "from": 0,
+   "perWeek": 90
+  },
+  "lohnwerk": {
+   "from": 4,
+   "perWeek": 70
+  }
+ },
+ "designs": [
+  {
+   "id": "people_only",
+   "label": "Support team only",
+   "note": "every ticket answered by a support agent (96% right, 13 minutes for a how-to).",
+   "auto_share": 0.0,
+   "cached_share": 0.0,
+   "client2_first4_auto": 0.0,
+   "client2_first4_wrong": 12,
+   "correct": 0.9585365853658536,
+   "cost": {
+    "model": 0.0,
+    "staff": 8.780000000000001,
+    "total": 12.639756097560976,
+    "wrong": 3.8597560975609757
+   },
+   "handoffs": 0,
+   "model_eur": 0.0,
+   "paths": {
+    "person": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 299.98333333333335,
+   "staff_min": 10.975,
+   "tickets": 1640,
+   "within_1h": 0.0,
+   "wrong_by_agent": 0,
+   "wrong_legal": 25,
+   "wrong_sent": 68
+  },
+  {
+   "id": "rag_bot",
+   "label": "Help-centre bot (RAG)",
+   "note": "retrieval over the help centre and an answer; no tenant, no checks.",
+   "auto_share": 1.0,
+   "cached_share": 0.0,
+   "client2_first4_auto": 1.0,
+   "client2_first4_wrong": 182,
+   "correct": 0.3567073170731707,
+   "cost": {
+    "model": 0.013354692073170731,
+    "staff": 0.0,
+    "total": 73.40359859451219,
+    "wrong": 73.39024390243902
+   },
+   "handoffs": 0,
+   "model_eur": 0.013354692073170731,
+   "paths": {
+    "agent": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 0.0,
+   "staff_min": 0.0,
+   "tickets": 1640,
+   "within_1h": 1.0,
+   "wrong_by_agent": 1055,
+   "wrong_legal": 634,
+   "wrong_sent": 1055
+  },
+  {
+   "id": "tenant_aware_bot",
+   "label": "Tenant-aware bot, no proof",
+   "note": "reads the tenant's version, edition and modules and filters articles by version; sends what it drafts.",
+   "auto_share": 1.0,
+   "cached_share": 0.4588007347467088,
+   "client2_first4_auto": 1.0,
+   "client2_first4_wrong": 80,
+   "correct": 0.8317073170731707,
+   "cost": {
+    "model": 0.011256563231707315,
+    "staff": 0.0,
+    "total": 20.261256563231708,
+    "wrong": 20.25
+   },
+   "handoffs": 0,
+   "model_eur": 0.011256563231707315,
+   "paths": {
+    "agent": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 0.0,
+   "staff_min": 0.0,
+   "tickets": 1640,
+   "within_1h": 1.0,
+   "wrong_by_agent": 276,
+   "wrong_legal": 185,
+   "wrong_sent": 276
+  },
+  {
+   "id": "platform_no_proof",
+   "label": "Platform without the replay",
+   "note": "The platform with this one part changed.",
+   "auto_share": 1.0,
+   "cached_share": 0.44957468152025526,
+   "client2_first4_auto": 1.0,
+   "client2_first4_wrong": 33,
+   "correct": 0.9109756097560976,
+   "cost": {
+    "model": 0.011378489451219513,
+    "staff": 0.0,
+    "total": 8.371134587012195,
+    "wrong": 8.359756097560975
+   },
+   "handoffs": 0,
+   "model_eur": 0.011378489451219513,
+   "paths": {
+    "agent": 1.0
+   },
+   "proof_caught": 0,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 0.0,
+   "staff_min": 0.0,
+   "tickets": 1640,
+   "within_1h": 1.0,
+   "wrong_by_agent": 146,
+   "wrong_legal": 55,
+   "wrong_sent": 146
+  },
+  {
+   "id": "platform_no_records",
+   "label": "Platform, replay without records",
+   "note": "The platform with this one part changed.",
+   "auto_share": 0.9878048780487805,
+   "cached_share": 0.45706951610462765,
+   "client2_first4_auto": 0.9857142857142858,
+   "client2_first4_wrong": 55,
+   "correct": 0.8890243902439025,
+   "cost": {
+    "model": 0.011658969329268291,
+    "staff": 0.06814634146341464,
+    "total": 15.738341896158536,
+    "wrong": 15.658536585365853
+   },
+   "handoffs": 20,
+   "model_eur": 0.011658969329268291,
+   "paths": {
+    "agent": 0.9878048780487805,
+    "handoff": 0.012195121951219513
+   },
+   "proof_caught": 103,
+   "repaired": 83,
+   "shadow": 0,
+   "staff_hours": 2.3283333333333336,
+   "staff_min": 0.0851829268292683,
+   "tickets": 1640,
+   "within_1h": 0.9878048780487805,
+   "wrong_by_agent": 181,
+   "wrong_legal": 164,
+   "wrong_sent": 182
+  },
+  {
+   "id": "platform_no_repair",
+   "label": "Platform without repair",
+   "note": "The platform with this one part changed.",
+   "auto_share": 0.9292682926829269,
+   "cached_share": 0.44957468152025526,
+   "client2_first4_auto": 0.9035714285714286,
+   "client2_first4_wrong": 6,
+   "correct": 0.9780487804878049,
+   "cost": {
+    "model": 0.011378489451219513,
+    "staff": 0.4365121951219513,
+    "total": 3.0820370260365855,
+    "wrong": 2.6341463414634148
+   },
+   "handoffs": 116,
+   "model_eur": 0.011378489451219513,
+   "paths": {
+    "agent": 0.9292682926829269,
+    "handoff": 0.07073170731707316
+   },
+   "proof_caught": 116,
+   "repaired": 0,
+   "shadow": 0,
+   "staff_hours": 14.914166666666667,
+   "staff_min": 0.545640243902439,
+   "tickets": 1640,
+   "within_1h": 0.9292682926829269,
+   "wrong_by_agent": 30,
+   "wrong_legal": 24,
+   "wrong_sent": 36
+  },
+  {
+   "id": "platform_no_model_gate",
+   "label": "Platform, cheaper model everywhere",
+   "note": "The platform with this one part changed.",
+   "auto_share": 0.973780487804878,
+   "cached_share": 0.45350989347610904,
+   "client2_first4_auto": 0.9785714285714285,
+   "client2_first4_wrong": 6,
+   "correct": 0.9713414634146341,
+   "cost": {
+    "model": 0.007964488475609757,
+    "staff": 0.15078048780487804,
+    "total": 3.4697205860365856,
+    "wrong": 3.3109756097560976
+   },
+   "handoffs": 43,
+   "model_eur": 0.007964488475609757,
+   "paths": {
+    "agent": 0.973780487804878,
+    "handoff": 0.02621951219512195
+   },
+   "proof_caught": 145,
+   "repaired": 102,
+   "shadow": 0,
+   "staff_hours": 5.151666666666667,
+   "staff_min": 0.18847560975609756,
+   "tickets": 1640,
+   "within_1h": 0.973780487804878,
+   "wrong_by_agent": 46,
+   "wrong_legal": 29,
+   "wrong_sent": 47
+  },
+  {
+   "id": "platform_with_shadow",
+   "label": "Platform with a shadow period",
+   "note": "The platform with this one part changed.",
+   "auto_share": 0.7481707317073171,
+   "cached_share": 0.44744312595467073,
+   "client2_first4_auto": 0.22857142857142856,
+   "client2_first4_wrong": 11,
+   "correct": 0.9701219512195122,
+   "cost": {
+    "model": 0.011850580243902438,
+    "staff": 1.2853902439024387,
+    "total": 4.3521188729268285,
+    "wrong": 3.0548780487804876
+   },
+   "handoffs": 21,
+   "model_eur": 0.011850580243902438,
+   "paths": {
+    "agent": 0.7481707317073171,
+    "handoff": 0.012804878048780487,
+    "shadow": 0.23902439024390243
+   },
+   "proof_caught": 116,
+   "repaired": 64,
+   "shadow": 392,
+   "staff_hours": 43.917500000000004,
+   "staff_min": 1.6067378048780485,
+   "tickets": 1640,
+   "within_1h": 0.7481707317073171,
+   "wrong_by_agent": 28,
+   "wrong_legal": 23,
+   "wrong_sent": 49
+  },
+  {
+   "id": "platform",
+   "label": "Platform (all of it)",
+   "note": "tenant-aware, record-aware, every procedure replayed in a sandbox copy of the tenant, two repair rounds, facts and known issues checked by tools, hand-off with the evidence, prompt caching, and a model gate that decides in euros.",
+   "auto_share": 0.9847560975609756,
+   "cached_share": 0.44744312595467073,
+   "client2_first4_auto": 0.9892857142857143,
+   "client2_first4_wrong": 6,
+   "correct": 0.9792682926829268,
+   "cost": {
+    "model": 0.011850580243902438,
+    "staff": 0.08182926829268292,
+    "total": 2.4900213119512196,
+    "wrong": 2.3963414634146343
+   },
+   "handoffs": 25,
+   "model_eur": 0.011850580243902438,
+   "paths": {
+    "agent": 0.9847560975609756,
+    "handoff": 0.01524390243902439
+   },
+   "proof_caught": 116,
+   "repaired": 91,
+   "shadow": 0,
+   "staff_hours": 2.7958333333333334,
+   "staff_min": 0.10228658536585365,
+   "tickets": 1640,
+   "within_1h": 0.9847560975609756,
+   "wrong_by_agent": 33,
+   "wrong_legal": 21,
+   "wrong_sent": 34
+  }
+ ],
+ "weekly": [
+  {
+   "week": 0,
+   "platform": {
+    "auto": 1.0,
+    "correct": 1.0,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 0
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.9555555555555556,
+    "n": 90,
+    "staff_min": 10.244444444444444,
+    "wrong": 4
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.8888888888888888,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 10
+   },
+   "platform_with_shadow": {
+    "auto": 0.1111111111111111,
+    "correct": 0.9555555555555556,
+    "n": 90,
+    "staff_min": 4.888888888888888,
+    "wrong": 4
+   }
+  },
+  {
+   "week": 1,
+   "platform": {
+    "auto": 0.9888888888888889,
+    "correct": 1.0,
+    "n": 90,
+    "staff_min": 0.06111111111111111,
+    "wrong": 0
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.9555555555555556,
+    "n": 90,
+    "staff_min": 9.28888888888889,
+    "wrong": 4
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.9,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 9
+   },
+   "platform_with_shadow": {
+    "auto": 0.5111111111111111,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 2.3833333333333333,
+    "wrong": 3
+   }
+  },
+  {
+   "week": 2,
+   "platform": {
+    "auto": 0.9333333333333333,
+    "correct": 0.9888888888888889,
+    "n": 90,
+    "staff_min": 0.44,
+    "wrong": 1
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.9555555555555556,
+    "n": 90,
+    "staff_min": 9.955555555555556,
+    "wrong": 4
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.8222222222222222,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 16
+   },
+   "platform_with_shadow": {
+    "auto": 0.7777777777777778,
+    "correct": 0.9777777777777777,
+    "n": 90,
+    "staff_min": 1.2527777777777778,
+    "wrong": 2
+   }
+  },
+  {
+   "week": 3,
+   "platform": {
+    "auto": 0.9666666666666667,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 0.1711111111111111,
+    "wrong": 3
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.9666666666666667,
+    "n": 90,
+    "staff_min": 10.566666666666666,
+    "wrong": 3
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.8777777777777778,
+    "n": 90,
+    "staff_min": 0.0,
+    "wrong": 11
+   },
+   "platform_with_shadow": {
+    "auto": 0.9111111111111111,
+    "correct": 0.9555555555555556,
+    "n": 90,
+    "staff_min": 0.5133333333333333,
+    "wrong": 4
+   }
+  },
+  {
+   "week": 4,
+   "platform": {
+    "auto": 0.94375,
+    "correct": 0.95,
+    "n": 160,
+    "staff_min": 0.4296875,
+    "wrong": 8
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.94375,
+    "n": 160,
+    "staff_min": 11.9125,
+    "wrong": 9
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.75,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 40
+   },
+   "platform_with_shadow": {
+    "auto": 0.51875,
+    "correct": 0.9375,
+    "n": 160,
+    "staff_min": 3.6678125,
+    "wrong": 10
+   }
+  },
+  {
+   "week": 5,
+   "platform": {
+    "auto": 0.98125,
+    "correct": 0.99375,
+    "n": 160,
+    "staff_min": 0.13406250000000003,
+    "wrong": 1
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 10.76875,
+    "wrong": 3
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.7875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 34
+   },
+   "platform_with_shadow": {
+    "auto": 0.56875,
+    "correct": 1.0,
+    "n": 160,
+    "staff_min": 2.8840624999999998,
+    "wrong": 0
+   }
+  },
+  {
+   "week": 6,
+   "platform": {
+    "auto": 0.99375,
+    "correct": 0.9875,
+    "n": 160,
+    "staff_min": 0.044687500000000005,
+    "wrong": 2
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.95,
+    "n": 160,
+    "staff_min": 11.05,
+    "wrong": 8
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.8,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 32
+   },
+   "platform_with_shadow": {
+    "auto": 0.675,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 2.1071874999999998,
+    "wrong": 5
+   }
+  },
+  {
+   "week": 7,
+   "platform": {
+    "auto": 1.0,
+    "correct": 0.98125,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 3
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 11.31875,
+    "wrong": 6
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.8625,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 22
+   },
+   "platform_with_shadow": {
+    "auto": 0.825,
+    "correct": 0.975,
+    "n": 160,
+    "staff_min": 1.285625,
+    "wrong": 4
+   }
+  },
+  {
+   "week": 8,
+   "platform": {
+    "auto": 0.99375,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 0.0171875,
+    "wrong": 5
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.9625,
+    "n": 160,
+    "staff_min": 11.09375,
+    "wrong": 6
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.85625,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 23
+   },
+   "platform_with_shadow": {
+    "auto": 0.89375,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 0.7115625,
+    "wrong": 5
+   }
+  },
+  {
+   "week": 9,
+   "platform": {
+    "auto": 1.0,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 5
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.95625,
+    "n": 160,
+    "staff_min": 11.1,
+    "wrong": 7
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.84375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 25
+   },
+   "platform_with_shadow": {
+    "auto": 0.96875,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 0.3128125,
+    "wrong": 5
+   }
+  },
+  {
+   "week": 10,
+   "platform": {
+    "auto": 1.0,
+    "correct": 0.975,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 4
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.9375,
+    "n": 160,
+    "staff_min": 11.2625,
+    "wrong": 10
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.8375,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 26
+   },
+   "platform_with_shadow": {
+    "auto": 0.94375,
+    "correct": 0.96875,
+    "n": 160,
+    "staff_min": 0.2646875,
+    "wrong": 5
+   }
+  },
+  {
+   "week": 11,
+   "platform": {
+    "auto": 0.99375,
+    "correct": 0.9875,
+    "n": 160,
+    "staff_min": 0.044687500000000005,
+    "wrong": 2
+   },
+   "people_only": {
+    "auto": 0.0,
+    "correct": 0.975,
+    "n": 160,
+    "staff_min": 11.45625,
+    "wrong": 4
+   },
+   "tenant_aware_bot": {
+    "auto": 1.0,
+    "correct": 0.825,
+    "n": 160,
+    "staff_min": 0.0,
+    "wrong": 28
+   },
+   "platform_with_shadow": {
+    "auto": 0.975,
+    "correct": 0.9875,
+    "n": 160,
+    "staff_min": 0.15125000000000002,
+    "wrong": 2
+   }
+  }
+ ],
+ "families": [
+  {
+   "family": "bank_sync",
+   "auto": 0.9935064935064936,
+   "correct": 0.9935064935064936,
+   "n": 154,
+   "staff_min": 0.017857142857142856,
+   "wrong": 1
+  },
+  {
+   "family": "bav",
+   "auto": 1.0,
+   "correct": 1.0,
+   "n": 62,
+   "staff_min": 0.0,
+   "wrong": 0
+  },
+  {
+   "family": "billing",
+   "auto": 0.9950738916256158,
+   "correct": 0.9802955665024631,
+   "n": 203,
+   "staff_min": 0.013546798029556651,
+   "wrong": 4
+  },
+  {
+   "family": "datev",
+   "auto": 0.9954545454545455,
+   "correct": 0.9727272727272728,
+   "n": 220,
+   "staff_min": 0.0325,
+   "wrong": 6
+  },
+  {
+   "family": "eau",
+   "auto": 0.984251968503937,
+   "correct": 0.9763779527559056,
+   "n": 127,
+   "staff_min": 0.1125984251968504,
+   "wrong": 3
+  },
+  {
+   "family": "elster",
+   "auto": 1.0,
+   "correct": 0.95,
+   "n": 100,
+   "staff_min": 0.0,
+   "wrong": 5
+  },
+  {
+   "family": "journal_crash",
+   "auto": 0.9859154929577465,
+   "correct": 1.0,
+   "n": 71,
+   "staff_min": 0.2323943661971831,
+   "wrong": 0
+  },
+  {
+   "family": "numbering",
+   "auto": 0.9573170731707317,
+   "correct": 0.975609756097561,
+   "n": 164,
+   "staff_min": 0.3051829268292683,
+   "wrong": 4
+  },
+  {
+   "family": "payroll",
+   "auto": 0.9929078014184397,
+   "correct": 0.9716312056737588,
+   "n": 141,
+   "staff_min": 0.05070921985815603,
+   "wrong": 4
+  },
+  {
+   "family": "pdf_missing",
+   "auto": 0.9485294117647058,
+   "correct": 0.9926470588235294,
+   "n": 136,
+   "staff_min": 0.28308823529411764,
+   "wrong": 1
+  },
+  {
+   "family": "xrechnung",
+   "auto": 0.9847328244274809,
+   "correct": 0.9770992366412213,
+   "n": 262,
+   "staff_min": 0.10916030534351145,
+   "wrong": 6
+  }
+ ],
+ "gate": [
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.00235339,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.007660169999999999,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 3.780218132753645,
+   "saving_eur": 0.005306779999999999,
+   "slice": "kontora/bank_sync/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.002493513043478261,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.00788594347826087,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 23,
+   "risk_eur": 6.281763826606875,
+   "saving_eur": 0.0053924304347826085,
+   "slice": "kontora/bank_sync/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0024242300000000003,
+    "reply": 0.975,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.007631415,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 3.835218132753645,
+   "saving_eur": 0.005207185,
+   "slice": "kontora/billing/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.002464507142857143,
+    "reply": 0.9642857142857143,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.008014949999999998,
+    "reply": 0.9642857142857143,
+    "wrong": 0.0
+   },
+   "n": 28,
+   "risk_eur": 5.258328554298524,
+   "saving_eur": 0.005550442857142855,
+   "slice": "kontora/billing/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0047426025,
+    "reply": 0.975,
+    "wrong": 0.025
+   },
+   "incumbent": {
+    "eur": 0.015132270000000003,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 15.778275554672758,
+   "saving_eur": 0.010389667500000003,
+   "slice": "kontora/datev/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.004703084210526316,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.015071952631578947,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 38,
+   "risk_eur": 9.915064291612596,
+   "saving_eur": 0.01036886842105263,
+   "slice": "kontora/datev/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.005020125,
+    "reply": 0.925,
+    "wrong": 0.2
+   },
+   "incumbent": {
+    "eur": 0.016365375,
+    "reply": 0.925,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 19.264008220655533,
+   "saving_eur": 0.011345250000000001,
+   "slice": "kontora/numbering/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.005141752631578947,
+    "reply": 0.8421052631578947,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.016461536842105266,
+    "reply": 0.8947368421052632,
+    "wrong": 0.0
+   },
+   "n": 19,
+   "risk_eur": 7.741300492304824,
+   "saving_eur": 0.011319784210526318,
+   "slice": "kontora/numbering/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0030423149999999994,
+    "reply": 0.8,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.00932169,
+    "reply": 0.85,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 4.000218132753645,
+   "saving_eur": 0.006279375000000001,
+   "slice": "kontora/pdf_missing/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.002491003448275862,
+    "reply": 0.9655172413793104,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.007733348275862069,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 29,
+   "risk_eur": 5.24412038149359,
+   "saving_eur": 0.005242344827586207,
+   "slice": "kontora/pdf_missing/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.004781185,
+    "reply": 0.875,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.01388229,
+    "reply": 0.975,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 9.670545331884114,
+   "saving_eur": 0.009101105,
+   "slice": "kontora/xrechnung/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0041819175,
+    "reply": 0.95,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.013328294999999999,
+    "reply": 0.95,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 9.450545331884113,
+   "saving_eur": 0.009146377499999999,
+   "slice": "kontora/xrechnung/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0025953625,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.007834275,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 16,
+   "risk_eur": 8.634534714493622,
+   "saving_eur": 0.0052389125,
+   "slice": "lohnwerk/bav/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0023043000000000004,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.0075129,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 2,
+   "risk_eur": 34.4114636642784,
+   "saving_eur": 0.0052086,
+   "slice": "lohnwerk/bav/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0022991142857142857,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.007497342857142859,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 21,
+   "risk_eur": 6.8121032014048355,
+   "saving_eur": 0.005198228571428574,
+   "slice": "lohnwerk/billing/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0022903800000000003,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.007471139999999999,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 5,
+   "risk_eur": 20.986267166042445,
+   "saving_eur": 0.0051807599999999995,
+   "slice": "lohnwerk/billing/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.004839524324324324,
+    "reply": 0.8378378378378378,
+    "wrong": 0.02702702702702703
+   },
+   "incumbent": {
+    "eur": 0.014968159459459458,
+    "reply": 0.9459459459459459,
+    "wrong": 0.0
+   },
+   "n": 37,
+   "risk_eur": 7.343256912782167,
+   "saving_eur": 0.010128635135135134,
+   "slice": "lohnwerk/eau/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0040267,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.013146766666666667,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 9,
+   "risk_eur": 13.805091705447575,
+   "saving_eur": 0.009120066666666666,
+   "slice": "lohnwerk/eau/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.004325168965517241,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.014175506896551724,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 29,
+   "risk_eur": 12.73099060890639,
+   "saving_eur": 0.009850337931034483,
+   "slice": "lohnwerk/elster/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.004307833333333334,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.014123500000000002,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 9,
+   "risk_eur": 34.51272926361894,
+   "saving_eur": 0.009815666666666669,
+   "slice": "lohnwerk/elster/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.002629784210526316,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.008552510526315789,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 19,
+   "risk_eur": 7.440247860725877,
+   "saving_eur": 0.005922726315789472,
+   "slice": "lohnwerk/journal_crash/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.0033587333333333336,
+    "reply": 0.8333333333333334,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.010026750000000001,
+    "reply": 0.8333333333333334,
+    "wrong": 0.0
+   },
+   "n": 6,
+   "risk_eur": 18.57116553120972,
+   "saving_eur": 0.006668016666666667,
+   "slice": "lohnwerk/journal_crash/en"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.004396605,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.014389815,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 40,
+   "risk_eur": 9.450545331884113,
+   "saving_eur": 0.00999321,
+   "slice": "lohnwerk/payroll/de"
+  },
+  {
+   "accept": false,
+   "candidate": {
+    "eur": 0.004400842857142857,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "incumbent": {
+    "eur": 0.014402528571428572,
+    "reply": 1.0,
+    "wrong": 0.0
+   },
+   "n": 7,
+   "risk_eur": 41.63639365918097,
+   "saving_eur": 0.010001685714285715,
+   "slice": "lohnwerk/payroll/en"
+  }
+ ],
+ "examples": {
+  "edition": {
+   "id": "dk00-019",
+   "platform": {
+    "answer": {
+     "kind": "route",
+     "queue": "sales",
+     "reply": "Your edition does not include this; sales will contact you."
+    },
+    "correct": true,
+    "eur": 0.00766,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Landratsamt Freising",
+        "leitweg_id": "991-52885-45"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "kind": "route",
+       "queue": "sales",
+       "reply": "Your edition does not include this; sales will contact you."
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "kind": "route",
+     "queue": "sales",
+     "reply": "Your edition does not include this; sales will contact you."
+    },
+    "correct": true,
+    "eur": 0.00755,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Landratsamt Freising",
+        "leitweg_id": "991-52885-45"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "kind": "route",
+       "queue": "sales",
+       "reply": "Your edition does not include this; sales will contact you."
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "xrechnung",
+    "kind": "route",
+    "lang": "de",
+    "product": "kontora",
+    "tenant": {
+     "company": "Vogel Medien GmbH",
+     "edition": "Pro",
+     "modules": [
+      "bank_sync",
+      "e_invoice"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": true,
+      "e_invoice_format": "PDF",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-023",
+     "version": "11.2"
+    },
+    "text": "Wie versende ich eine XRechnung an Landratsamt Freising? Die Leitweg-ID lautet 991-52885-45.",
+    "truth": {
+     "queue": "sales"
+    },
+    "week": 0
+   }
+  },
+  "known-issue": {
+   "id": "dk01-031",
+   "platform": {
+    "answer": {
+     "expect": {
+      "customer": "Stadtwerke Kassel",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "kind": "procedure",
+     "reply": "Please send the invoice again.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Stadtwerke Kassel",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": true,
+    "eur": 0.0182,
+    "path": "handoff",
+    "repairs": 2,
+    "status": "handed_off",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "pdf_missing",
+       "kind": "known_issue",
+       "params": {}
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Stadtwerke Kassel",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Please send the invoice again.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Stadtwerke Kassel",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "KF-E1110",
+      "error": "KF-E1110: default e-invoice format is not XRechnung",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Stadtwerke Kassel",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Please send the invoice again.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Stadtwerke Kassel",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "KF-E1110",
+      "error": "KF-E1110: default e-invoice format is not XRechnung",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Stadtwerke Kassel",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Please send the invoice again.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Stadtwerke Kassel",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "KF-E1110",
+      "error": "KF-E1110: default e-invoice format is not XRechnung",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": "KF-E1110: default e-invoice format is not XRechnung"
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "customer": "Stadtwerke Kassel",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "kind": "procedure",
+     "reply": "Please send the invoice again.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Stadtwerke Kassel",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.00767,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "pdf_missing",
+       "kind": "known_issue",
+       "params": {}
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Stadtwerke Kassel",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Please send the invoice again.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Stadtwerke Kassel",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "pdf_missing",
+    "kind": "known_issue",
+    "lang": "de",
+    "product": "kontora",
+    "tenant": {
+     "company": "Seidel Elektro GmbH",
+     "edition": "Enterprise",
+     "modules": [
+      "e_invoice"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": true,
+      "e_invoice_format": "PDF",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-033",
+     "version": "12.0"
+    },
+    "text": "Seit dem Update fehlt beim E-Mail-Versand der XRechnung das PDF. Ist das ein Fehler?",
+    "truth": {
+     "issue": "KI-1203"
+    },
+    "week": 1
+   }
+  },
+  "real-defect": {
+   "id": "dl04-026",
+   "platform": {
+    "answer": {
+     "kind": "route",
+     "queue": "engineering",
+     "reply": "This is a defect; engineering has it."
+    },
+    "correct": true,
+    "eur": 0.01256,
+    "path": "agent",
+    "repairs": 1,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "journal_crash",
+       "kind": "procedure",
+       "params": {
+        "month": "März"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "journal_exported",
+        "month": "März"
+       },
+       "kind": "procedure",
+       "reply": "Update the tables, then export again.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Rechengrößen"
+        },
+        {
+         "action": "tables.update",
+         "args": {
+          "year": 2027
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Abrechnung > Lauf starten"
+        },
+        {
+         "action": "journal.export",
+         "args": {
+          "month": "März"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "LW-900",
+      "error": "LW-900: internal error while exporting the payroll journal",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "kind": "route",
+       "queue": "engineering",
+       "reply": "This is a defect; engineering has it."
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "event": "journal_exported",
+      "month": "März"
+     },
+     "kind": "procedure",
+     "reply": "Update the tables, then export again.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Rechengrößen"
+      },
+      {
+       "action": "tables.update",
+       "args": {
+        "year": 2027
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Abrechnung > Lauf starten"
+      },
+      {
+       "action": "journal.export",
+       "args": {
+        "month": "März"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.00743,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "journal_crash",
+       "kind": "procedure",
+       "params": {
+        "month": "März"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "journal_exported",
+        "month": "März"
+       },
+       "kind": "procedure",
+       "reply": "Update the tables, then export again.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Rechengrößen"
+        },
+        {
+         "action": "tables.update",
+         "args": {
+          "year": 2027
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Abrechnung > Lauf starten"
+        },
+        {
+         "action": "journal.export",
+         "args": {
+          "month": "März"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "journal_crash",
+    "kind": "route",
+    "lang": "de",
+    "product": "lohnwerk",
+    "tenant": {
+     "company": "Winter Spedition GmbH",
+     "edition": "Plus",
+     "modules": [
+      "elster",
+      "zeitwirtschaft"
+     ],
+     "product": "lohnwerk",
+     "settings": {
+      "elster_certificate": true,
+      "rate_table_year": 2026
+     },
+     "tenant": "LO-013",
+     "version": "2027.1"
+    },
+    "text": "Der Export des Lohnjournals für März stürzt mit LW-900 ab.",
+    "truth": {
+     "queue": "engineering"
+    },
+    "week": 4
+   }
+  },
+  "record-level": {
+   "id": "dk02-041",
+   "platform": {
+    "answer": {
+     "expect": {
+      "customer": "Gemeinde Lindau",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "kind": "procedure",
+     "reply": "Corrected after checking your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Module"
+      },
+      {
+       "action": "module.enable",
+       "args": {
+        "module": "e_invoice"
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Einstellungen > E-Rechnung"
+      },
+      {
+       "field": "e_invoice_format",
+       "op": "set",
+       "value": "XRechnung"
+      },
+      {
+       "op": "open",
+       "path": "Kunden"
+      },
+      {
+       "field": "leitweg_id",
+       "op": "set",
+       "record": "Gemeinde Lindau",
+       "value": "991-65505-33"
+      },
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Gemeinde Lindau",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": true,
+    "eur": 0.02127,
+    "path": "agent",
+    "repairs": 1,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Gemeinde Lindau",
+        "leitweg_id": "991-65505-33"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "set_format",
+        "set_leitweg",
+        "send_xrechnung"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Gemeinde Lindau",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > E-Rechnung"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Kunden"
+        },
+        {
+         "field": "leitweg_id",
+         "op": "set",
+         "record": "Gemeinde Lindau",
+         "value": "991-65505-33"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Gemeinde Lindau",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "KF-E1101",
+      "error": "KF-E1101: module E-Rechnung is not active",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Gemeinde Lindau",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Corrected after checking your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Module"
+        },
+        {
+         "action": "module.enable",
+         "args": {
+          "module": "e_invoice"
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Einstellungen > E-Rechnung"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Kunden"
+        },
+        {
+         "field": "leitweg_id",
+         "op": "set",
+         "record": "Gemeinde Lindau",
+         "value": "991-65505-33"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Gemeinde Lindau",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "customer": "Gemeinde Lindau",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > E-Rechnung"
+      },
+      {
+       "field": "e_invoice_format",
+       "op": "set",
+       "value": "XRechnung"
+      },
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Gemeinde Lindau",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.01474,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "xrechnung",
+       "kind": "procedure",
+       "params": {
+        "customer": "Gemeinde Lindau",
+        "leitweg_id": "991-65505-33"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "set_format",
+        "send_xrechnung"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "customer": "Gemeinde Lindau",
+        "event": "invoice_sent",
+        "format": "XRechnung"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > E-Rechnung"
+        },
+        {
+         "field": "e_invoice_format",
+         "op": "set",
+         "value": "XRechnung"
+        },
+        {
+         "op": "open",
+         "path": "Belege > Rechnungen"
+        },
+        {
+         "action": "invoice.send",
+         "args": {
+          "customer": "Gemeinde Lindau",
+          "format": "XRechnung"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "xrechnung",
+    "kind": "procedure",
+    "lang": "de",
+    "product": "kontora",
+    "tenant": {
+     "company": "Pohl Immobilien GmbH",
+     "edition": "Enterprise",
+     "modules": [
+      "bank_sync",
+      "datev_export",
+      "multi_company"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": false,
+      "e_invoice_format": "PDF",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-029",
+     "version": "12.0"
+    },
+    "text": "Wie versende ich eine XRechnung an Gemeinde Lindau? Die Leitweg-ID lautet 991-65505-33.",
+    "truth": {
+     "event": {
+      "customer": "Gemeinde Lindau",
+      "event": "invoice_sent",
+      "format": "XRechnung"
+     },
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Module"
+      },
+      {
+       "action": "module.enable",
+       "args": {
+        "module": "e_invoice"
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Einstellungen > E-Rechnung"
+      },
+      {
+       "field": "e_invoice_format",
+       "op": "set",
+       "value": "XRechnung"
+      },
+      {
+       "op": "open",
+       "path": "Kunden"
+      },
+      {
+       "field": "leitweg_id",
+       "op": "set",
+       "record": "Gemeinde Lindau",
+       "value": "991-65505-33"
+      },
+      {
+       "op": "open",
+       "path": "Belege > Rechnungen"
+      },
+      {
+       "action": "invoice.send",
+       "args": {
+        "customer": "Gemeinde Lindau",
+        "format": "XRechnung"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "week": 2
+   }
+  },
+  "stale-article": {
+   "id": "dk00-014",
+   "platform": {
+    "answer": {
+     "expect": {
+      "event": "numbering_set",
+      "prefix": "K-"
+     },
+     "kind": "procedure",
+     "reply": "Corrected after checking your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Belege > Nummernkreise"
+      },
+      {
+       "field": "invoice_prefix",
+       "op": "set",
+       "value": "K-"
+      },
+      {
+       "action": "numbering.apply",
+       "op": "run"
+      }
+     ]
+    },
+    "correct": true,
+    "eur": 0.02002,
+    "path": "agent",
+    "repairs": 1,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "numbering",
+       "kind": "procedure",
+       "params": {
+        "prefix": "K-"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "set_prefix"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "numbering_set",
+        "prefix": "K-"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Nummernkreise"
+        },
+        {
+         "field": "invoice_prefix",
+         "op": "set",
+         "value": "K-"
+        },
+        {
+         "action": "numbering.apply",
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "UI-404",
+      "error": "UI-404: menu 'Einstellungen > Nummernkreise' does not exist in version 12.0",
+      "ok": false,
+      "step": "check",
+      "unchecked": false
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "numbering_set",
+        "prefix": "K-"
+       },
+       "kind": "procedure",
+       "reply": "Corrected after checking your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Belege > Nummernkreise"
+        },
+        {
+         "field": "invoice_prefix",
+         "op": "set",
+         "value": "K-"
+        },
+        {
+         "action": "numbering.apply",
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "repair"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "event": "numbering_set",
+      "prefix": "K-"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Nummernkreise"
+      },
+      {
+       "field": "invoice_prefix",
+       "op": "set",
+       "value": "K-"
+      },
+      {
+       "action": "numbering.apply",
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.01448,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "numbering",
+       "kind": "procedure",
+       "params": {
+        "prefix": "K-"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "set_prefix"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "numbering_set",
+        "prefix": "K-"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Einstellungen > Nummernkreise"
+        },
+        {
+         "field": "invoice_prefix",
+         "op": "set",
+         "value": "K-"
+        },
+        {
+         "action": "numbering.apply",
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "numbering",
+    "kind": "procedure",
+    "lang": "de",
+    "product": "kontora",
+    "tenant": {
+     "company": "Seidel Elektro GmbH",
+     "edition": "Enterprise",
+     "modules": [
+      "e_invoice"
+     ],
+     "product": "kontora",
+     "settings": {
+      "datev_consultant_no": true,
+      "e_invoice_format": "PDF",
+      "invoice_prefix": "RE-"
+     },
+     "tenant": "KO-033",
+     "version": "12.0"
+    },
+    "text": "Wie ändere ich das Präfix unserer Rechnungsnummern auf K-?",
+    "truth": {
+     "event": {
+      "event": "numbering_set",
+      "prefix": "K-"
+     },
+     "steps": [
+      {
+       "op": "open",
+       "path": "Einstellungen > Belege > Nummernkreise"
+      },
+      {
+       "field": "invoice_prefix",
+       "op": "set",
+       "value": "K-"
+      },
+      {
+       "action": "numbering.apply",
+       "op": "run"
+      }
+     ]
+    },
+    "week": 0
+   }
+  },
+  "two-causes": {
+   "id": "dl04-052",
+   "platform": {
+    "answer": {
+     "expect": {
+      "event": "payroll_run",
+      "month": "Januar"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Verwaltung > Tabellen"
+      },
+      {
+       "action": "tables.update",
+       "args": {
+        "year": 2027
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Personal > Mitarbeiter"
+      },
+      {
+       "field": "contribution_group",
+       "op": "set",
+       "record": "Lena Schulz",
+       "value": "1111"
+      },
+      {
+       "op": "open",
+       "path": "Abrechnung > Lauf"
+      },
+      {
+       "action": "payroll.run",
+       "args": {
+        "month": "Januar"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": true,
+    "eur": 0.01454,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "payroll",
+       "kind": "procedure",
+       "params": {
+        "month": "Januar"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "update_tables",
+        "set_group",
+        "run_payroll"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "payroll_run",
+        "month": "Januar"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Verwaltung > Tabellen"
+        },
+        {
+         "action": "tables.update",
+         "args": {
+          "year": 2027
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Personal > Mitarbeiter"
+        },
+        {
+         "field": "contribution_group",
+         "op": "set",
+         "record": "Lena Schulz",
+         "value": "1111"
+        },
+        {
+         "op": "open",
+         "path": "Abrechnung > Lauf"
+        },
+        {
+         "action": "payroll.run",
+         "args": {
+          "month": "Januar"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": false
+     }
+    ],
+    "why": ""
+   },
+   "tenant_aware_bot": {
+    "answer": {
+     "expect": {
+      "event": "payroll_run",
+      "month": "Januar"
+     },
+     "kind": "procedure",
+     "reply": "Here is how to do it in your installation.",
+     "steps": [
+      {
+       "op": "open",
+       "path": "Verwaltung > Tabellen"
+      },
+      {
+       "action": "tables.update",
+       "args": {
+        "year": 2027
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Abrechnung > Lauf"
+      },
+      {
+       "action": "payroll.run",
+       "args": {
+        "month": "Januar"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "correct": false,
+    "eur": 0.01424,
+    "path": "agent",
+    "repairs": 0,
+    "status": "replied",
+    "trace": [
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "family": "payroll",
+       "kind": "procedure",
+       "params": {
+        "month": "Januar"
+       }
+      },
+      "prompt": "support-v4",
+      "step": "triage"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "needs": [
+        "update_tables",
+        "run_payroll"
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "model": "sonnet-sim",
+      "out": {
+       "expect": {
+        "event": "payroll_run",
+        "month": "Januar"
+       },
+       "kind": "procedure",
+       "reply": "Here is how to do it in your installation.",
+       "steps": [
+        {
+         "op": "open",
+         "path": "Verwaltung > Tabellen"
+        },
+        {
+         "action": "tables.update",
+         "args": {
+          "year": 2027
+         },
+         "op": "run"
+        },
+        {
+         "op": "open",
+         "path": "Abrechnung > Lauf"
+        },
+        {
+         "action": "payroll.run",
+         "args": {
+          "month": "Januar"
+         },
+         "op": "run"
+        }
+       ]
+      },
+      "prompt": "support-v4",
+      "step": "draft"
+     },
+     {
+      "code": "",
+      "error": "",
+      "ok": true,
+      "step": "check",
+      "unchecked": true
+     }
+    ],
+    "why": ""
+   },
+   "ticket": {
+    "family": "payroll",
+    "kind": "procedure",
+    "lang": "en",
+    "product": "lohnwerk",
+    "tenant": {
+     "company": "Franke Software AG",
+     "edition": "Plus",
+     "modules": [
+      "eau",
+      "zeitwirtschaft"
+     ],
+     "product": "lohnwerk",
+     "settings": {
+      "elster_certificate": true,
+      "rate_table_year": 2026
+     },
+     "tenant": "LO-027",
+     "version": "2026.2"
+    },
+    "text": "The payroll run for January stops with LW-310 'Beitragsgruppe ungültig'.",
+    "truth": {
+     "event": {
+      "event": "payroll_run",
+      "month": "Januar"
+     },
+     "steps": [
+      {
+       "op": "open",
+       "path": "Verwaltung > Tabellen"
+      },
+      {
+       "action": "tables.update",
+       "args": {
+        "year": 2027
+       },
+       "op": "run"
+      },
+      {
+       "op": "open",
+       "path": "Personal > Mitarbeiter"
+      },
+      {
+       "field": "contribution_group",
+       "op": "set",
+       "record": "Lena Schulz",
+       "value": "1111"
+      },
+      {
+       "op": "open",
+       "path": "Abrechnung > Lauf"
+      },
+      {
+       "action": "payroll.run",
+       "args": {
+        "month": "Januar"
+       },
+       "op": "run"
+      }
+     ]
+    },
+    "week": 4
+   }
+  }
+ },
+ "claims": [
+  {
+   "checks": [
+    {
+     "lhs": 0.9793,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.correct",
+     "rhs": 0.9585
+    },
+    {
+     "lhs": 0.1023,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform.staff_min",
+     "rhs": 0.5487
+    }
+   ],
+   "holds": true,
+   "id": "as_right_as_people_for_a_fraction_of_the_time",
+   "text": "The platform answers at least as many tickets correctly as the support team alone, with under 5% of its staff minutes per ticket."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 4.2941,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.wrong_ratio_without_proof",
+     "rhs": 3.0
+    }
+   ],
+   "holds": true,
+   "id": "proof_is_what_makes_replies_safe",
+   "text": "Without the replay in the customer's tenant, the same agent sends at least three times as many wrong replies."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 5.3529,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.wrong_ratio_without_records",
+     "rhs": 3.0
+    }
+   ],
+   "holds": true,
+   "id": "a_proof_without_records_is_false_comfort",
+   "text": "Proving in a sandbox without the customer's records lets record-level mistakes through; wrong replies rise at least threefold."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.8317,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.tenant_aware_bot.correct",
+     "rhs": 0.6567
+    }
+   ],
+   "holds": true,
+   "id": "the_tenant_beats_the_help_centre",
+   "text": "Knowing the tenant's version, edition and modules raises a plain agent's correct answers by at least 30 points over a help-centre bot."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 4.64,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.handoff_ratio_without_repair",
+     "rhs": 3.0
+    }
+   ],
+   "holds": true,
+   "id": "repair_keeps_tickets_off_the_queue",
+   "text": "Without feeding the failed replay back to the model, at least three times as many tickets end with a person."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.0039,
+     "ok": true,
+     "op": "<",
+     "path": "derived.saving_ungated_model_eur",
+     "rhs": 0.01
+    },
+    {
+     "lhs": 13.0,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.extra_wrong_ungated_model",
+     "rhs": 8.0
+    },
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "derived.gate_accepted",
+     "rhs": 2.0
+    }
+   ],
+   "holds": true,
+   "id": "the_model_gate_decides_in_euros",
+   "text": "Switching to the cheaper model everywhere saves under one cent a ticket and sends at least 8 more wrong replies; the gate, deciding in euros, keeps the incumbent on all but at most two task types."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.9893,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.client2_first4_auto",
+     "rhs": 0.9
+    },
+    {
+     "lhs": 0.2286,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform_with_shadow.client2_first4_auto",
+     "rhs": 0.5
+    }
+   ],
+   "holds": true,
+   "id": "the_second_client_is_live_on_day_one",
+   "text": "On the shared platform the second client's tickets are at least 90% answered by the agent in its first four weeks, against at most half with a shadow period."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.803,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.cost_cut_vs_people",
+     "rhs": 0.6
+    }
+   ],
+   "holds": true,
+   "id": "cheaper_per_ticket_than_people",
+   "text": "Counting staff time, model tokens and the cost of wrong replies, a ticket costs at least 60% less than with people alone."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 33.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.wrong_by_agent",
+     "rhs": 15.0
+    }
+   ],
+   "holds": true,
+   "id": "limit_proof_checks_steps_not_intent",
+   "text": "Limit: a replay proves the steps work, not that they answer the question; at least 15 wrong replies passed it (a transposed digit, a misread request)."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 1.5045,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.shadow_extra_staff_min",
+     "rhs": 1.0
+    },
+    {
+     "lhs": 49.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform_with_shadow.wrong_sent",
+     "rhs": 34.0
+    }
+   ],
+   "holds": true,
+   "id": "limit_shadow_mode_costs_more_than_it_saves",
+   "text": "Limit: a shadow period before go-live costs at least a staff minute per ticket and does not reduce wrong answers, because people err too."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 25.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform.handoffs",
+     "rhs": 16.4
+    }
+   ],
+   "holds": true,
+   "id": "limit_some_tickets_still_need_people",
+   "text": "Limit: at least 1% of tickets still end with a person (defects, editions, failed proofs)."
+  }
+ ],
+ "held": 11,
+ "total": 11,
+ "derived": {
+  "cost_cut_vs_people": 0.8030008417305058,
+  "extra_wrong_ungated_model": 13,
+  "gate_accepted": 0,
+  "gate_task_types": 24,
+  "handoff_ratio_without_repair": 4.64,
+  "saving_ungated_model_eur": 0.0038860917682926807,
+  "shadow_extra_staff_min": 1.5044512195121948,
+  "staff_cut_vs_people": 0.9906800377798767,
+  "wrong_ratio_without_proof": 4.294117647058823,
+  "wrong_ratio_without_records": 5.352941176470588
+ }
+}

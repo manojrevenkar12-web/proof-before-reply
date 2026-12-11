@@ -1,0 +1,12 @@
+.hero { max-width: var(--max); margin: 0 auto; padding: var(--s7) var(--s5) var(--s5); display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--s7); align-items: start; }
+.hero-kicker { font-family: var(--mono); font-size: var(--t-sm); color: var(--proof); margin: 0 0 var(--s4); }
+.hero h1 { font-size: var(--t-2xl); font-stretch: var(--narrow); font-weight: 700; line-height: var(--lh-tight); letter-spacing: -0.01em; margin: 0 0 var(--s5); }
+.hero-body { color: var(--muted); max-width: var(--measure); margin: 0 0 var(--s6); }
+.hero-table { border-collapse: collapse; width: 100%; font-size: var(--t-sm); font-variant-numeric: tabular-nums; }
+.hero-table caption { text-align: left; color: var(--muted); padding-bottom: var(--s2); }
+.hero-table th, .hero-table td { text-align: right; padding: var(--s2) var(--s3); border-bottom: 1px solid var(--line); }
+.hero-table th[scope="row"] { text-align: left; font-weight: 400; padding-left: 0; }
+.hero-table thead th { font-weight: 600; color: var(--muted); }
+.hero-table td.lead { color: var(--proof); font-weight: 650; }
+.hero-replay { padding-top: var(--s2); }
+@media (max-width: 880px) { .hero { grid-template-columns: 1fr; gap: var(--s6); } .hero h1 { font-size: var(--t-xl); } }

@@ -1,0 +1,10 @@
+.weeks { display: grid; grid-template-columns: repeat(auto-fit, minmax(68px, 1fr)); gap: var(--s2); }
+.week { display: flex; flex-direction: column; align-items: center; gap: var(--s1); font-size: var(--t-xs); font-variant-numeric: tabular-nums; padding: var(--s2) 0; border-radius: var(--r2); }
+.week.joins { background: var(--proof-soft); }
+.week-col { width: 60%; height: var(--col-h); background: var(--line-soft); border-radius: var(--r1); display: flex; align-items: flex-end; overflow: hidden; }
+.week-fill { display: block; width: 100%; background: var(--proof); border-radius: var(--r1) var(--r1) 0 0; }
+.week-auto { font-weight: 600; }
+.week-wrong { color: var(--muted); }
+.week-wrong.some { color: var(--fail); }
+.week-n { color: var(--muted); text-align: center; }
+.weeks-key { color: var(--muted); font-size: var(--t-sm); margin: var(--s3) 0 0; }

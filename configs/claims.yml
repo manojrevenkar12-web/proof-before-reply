@@ -1,0 +1,52 @@
+# Pre-registered before the held-out weeks were run. `pbr lock` hashes this file; the held-out run refuses to start
+# if it changed. A claim holds only if every check holds. Limits are claims too.
+claims:
+  - id: as_right_as_people_for_a_fraction_of_the_time
+    text: The platform answers at least as many tickets correctly as the support team alone, with under 5% of its staff minutes per ticket.
+    checks:
+      - {path: designs.platform.correct, op: ">=", ref: designs.people_only.correct}
+      - {path: designs.platform.staff_min, op: "<=", ref: designs.people_only.staff_min, factor: 0.05}
+  - id: proof_is_what_makes_replies_safe
+    text: Without the replay in the customer's tenant, the same agent sends at least three times as many wrong replies.
+    checks:
+      - {path: derived.wrong_ratio_without_proof, op: ">=", value: 3}
+  - id: a_proof_without_records_is_false_comfort
+    text: Proving in a sandbox without the customer's records lets record-level mistakes through; wrong replies rise at least threefold.
+    checks:
+      - {path: derived.wrong_ratio_without_records, op: ">=", value: 3}
+  - id: the_tenant_beats_the_help_centre
+    text: Knowing the tenant's version, edition and modules raises a plain agent's correct answers by at least 30 points over a help-centre bot.
+    checks:
+      - {path: designs.tenant_aware_bot.correct, op: ">=", ref: designs.rag_bot.correct, add: 0.30}
+  - id: repair_keeps_tickets_off_the_queue
+    text: Without feeding the failed replay back to the model, at least three times as many tickets end with a person.
+    checks:
+      - {path: derived.handoff_ratio_without_repair, op: ">=", value: 3}
+  - id: the_model_gate_decides_in_euros
+    text: Switching to the cheaper model everywhere saves under one cent a ticket and sends at least 8 more wrong replies; the gate, deciding in euros, keeps the incumbent on all but at most two task types.
+    checks:
+      - {path: derived.saving_ungated_model_eur, op: "<", value: 0.01}
+      - {path: derived.extra_wrong_ungated_model, op: ">=", value: 8}
+      - {path: derived.gate_accepted, op: "<=", value: 2}
+  - id: the_second_client_is_live_on_day_one
+    text: On the shared platform the second client's tickets are at least 90% answered by the agent in its first four weeks, against at most half with a shadow period.
+    checks:
+      - {path: designs.platform.client2_first4_auto, op: ">=", value: 0.9}
+      - {path: designs.platform_with_shadow.client2_first4_auto, op: "<=", value: 0.5}
+  - id: cheaper_per_ticket_than_people
+    text: Counting staff time, model tokens and the cost of wrong replies, a ticket costs at least 60% less than with people alone.
+    checks:
+      - {path: derived.cost_cut_vs_people, op: ">=", value: 0.6}
+  - id: limit_proof_checks_steps_not_intent
+    text: "Limit: a replay proves the steps work, not that they answer the question; at least 15 wrong replies passed it (a transposed digit, a misread request)."
+    checks:
+      - {path: designs.platform.wrong_by_agent, op: ">=", value: 15}
+  - id: limit_shadow_mode_costs_more_than_it_saves
+    text: "Limit: a shadow period before go-live costs at least a staff minute per ticket and does not reduce wrong answers, because people err too."
+    checks:
+      - {path: derived.shadow_extra_staff_min, op: ">=", value: 1}
+      - {path: designs.platform_with_shadow.wrong_sent, op: ">=", ref: designs.platform.wrong_sent}
+  - id: limit_some_tickets_still_need_people
+    text: "Limit: at least 1% of tickets still end with a person (defects, editions, failed proofs)."
+    checks:
+      - {path: designs.platform.handoffs, op: ">=", ref: designs.platform.tickets, factor: 0.01}

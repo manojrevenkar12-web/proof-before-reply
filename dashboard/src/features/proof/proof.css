@@ -1,0 +1,16 @@
+.proof { list-style: none; margin: 0; padding: 0; border-left: var(--rail) solid var(--line); }
+.proof-entry { position: relative; padding: var(--s2) 0 var(--s3) var(--s4); }
+.proof-entry::before { content: ""; position: absolute; left: calc(-1 * var(--rail) - 5px); top: calc(var(--s2) + 6px); width: 9px; height: 9px; border-radius: 50%; background: var(--bot); box-shadow: 0 0 0 3px var(--page); }
+.proof-title { margin: 0; font-weight: 600; font-size: var(--t-sm); }
+.proof-detail { margin: var(--s1) 0 0; color: var(--muted); font-size: var(--t-sm); max-width: var(--measure); }
+.proof-steps { list-style: none; margin: var(--s2) 0 0; padding: var(--s2) var(--s3); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r2); font-size: var(--t-sm); }
+.proof-steps li { padding: 2px 0; }
+.proof-steps .verb { display: inline-block; min-width: 3.4em; color: var(--muted); }
+.tone-draft::before { background: var(--ink); }
+.tone-pass::before, .tone-sent::before { background: var(--proof); }
+.tone-pass .proof-title, .tone-sent .proof-title { color: var(--proof); }
+.tone-fail::before { background: var(--fail); }
+.tone-fail .proof-title { color: var(--fail); }
+.tone-fail .proof-detail { color: var(--fail); }
+.tone-handoff::before { background: var(--handoff); }
+.tone-handoff .proof-title { color: var(--handoff); }

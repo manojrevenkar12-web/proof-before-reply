@@ -1,0 +1,20 @@
+image:
+  repository: ghcr.io/manojrevenkar12-web/proof-before-reply
+  tag: "1.0.0"
+client: kontora                 # which adapter this release serves
+replicas: 2
+resources:
+  requests: {cpu: 250m, memory: 384Mi}
+  limits: {cpu: "1", memory: 768Mi}
+autoscaling: {enabled: true, min: 2, max: 6, cpu: 70}
+model:
+  name: claude-sonnet-4-5
+  secretName: pbr-anthropic     # key "api-key"
+sandbox:
+  # the client's staging API that copies a tenant for a replay; the only other host the pods may reach
+  url: https://sandbox.client.example.de
+  egressCIDR: 10.30.0.0/16
+ingress:
+  enabled: true
+  host: support-agent.client.example.de
+  className: nginx

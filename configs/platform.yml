@@ -1,0 +1,21 @@
+# Designs, prices and gates. Changing this file is a change to gate.
+lead: platform
+incumbent: sonnet-sim
+designs:
+  people_only:            {agent: false, tenant_aware: false, records: false, prove: false, repair: false, checks: false, onboarding_gate: false, model_gate: never}
+  rag_bot:                {tenant_aware: false, records: false, prove: false, repair: false, checks: false, onboarding_gate: false, model_gate: never, caching: false}
+  tenant_aware_bot:       {records: false, prove: false, repair: false, checks: false, onboarding_gate: false, model_gate: never}
+  platform_no_proof:      {prove: false, repair: false, checks: false, onboarding_gate: false}
+  platform_no_records:    {records: false, onboarding_gate: false}
+  platform_no_repair:     {repair: false, onboarding_gate: false}
+  platform_no_model_gate: {model_gate: switch, onboarding_gate: false}
+  platform_with_shadow:   {}
+  platform:               {onboarding_gate: false}
+onboarding: {min_cases: 12, min_precision: 0.97}
+model_change: {week: 7, candidate: haiku-sim, eval_cases: 40, min_cases: 12}
+prices:
+  models:   # EUR per million tokens; cached input at a tenth; seconds per call
+    sonnet-sim: {in: 3.0, cached: 0.3, out: 15.0, latency_s: 1.2, tps: 70}
+    haiku-sim:  {in: 1.0, cached: 0.1, out: 5.0, latency_s: 0.6, tps: 140}
+  eur: {staff_hour: 48, wrong_reply: 60, wrong_reply_legal: 150}
+reproduction: {rel: 0.02, abs: 0.002}

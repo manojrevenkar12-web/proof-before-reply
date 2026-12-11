@@ -1,0 +1,45 @@
+# The simulated world. Everything here is the world's truth; the platform never reads this file.
+seeds: {dev: 23, heldout: 71}
+weeks: 12
+german_share: 0.7
+products:
+  kontora:                       # client 1: accounting SaaS, engagement starts in week 0
+    tenants: 40
+    version_mix: [0.15, 0.40, 0.45]
+    edition_mix: [0.25, 0.50, 0.25]
+    module_on: 0.7
+    tickets_per_week: 90
+    live_from_week: 0
+  lohnwerk:                      # client 2: payroll SaaS, engagement starts in week 4 on the same platform
+    tenants: 30
+    version_mix: [0.25, 0.35, 0.40]
+    edition_mix: [0.30, 0.45, 0.25]
+    module_on: 0.7
+    tickets_per_week: 70
+    live_from_week: 4
+kb_late: {"kontora:set_prefix": 6, "lohnwerk:fetch_eau": 7}   # new-version articles published late (week)
+
+# Simulated Claude-class models. Slip rates per decision; see saf.sim.model for what moves them.
+models:
+  sonnet-sim:
+    triage_err: 0.03
+    diagnose_err: 0.04          # reading the tenant config and naming the cause
+    param_err: {de: 0.03, en: 0.015}
+    pick_version: 0.85          # picks the article whose version matches, when it can see the version
+    repair: {ui: 0.85, module: 0.9, record: 0.8, param: 0.7}
+    bug_vs_fix: 0.85            # recognises a real defect rather than inventing a fix
+    tokens_out: {triage: 60, draft: 380, repair: 260}
+  haiku-sim:
+    triage_err: 0.05
+    diagnose_err: 0.07
+    param_err: {de: 0.18, en: 0.03}  # weaker on German free text: identifiers inside German sentences
+    pick_version: 0.8
+    repair: {ui: 0.75, module: 0.85, record: 0.7, param: 0.5}
+    bug_vs_fix: 0.75
+    tokens_out: {triage: 60, draft: 340, repair: 240}
+people:
+  correct: 0.96                 # a support agent's answer is right this often
+  minutes: {procedure: 13, route: 5, statement: 5, known_issue: 10}
+  engineering_minutes: 25       # a defect that reaches engineering
+  assisted_factor: 0.55         # with the agent's draft, the evidence and the failed replay attached
+  first_response_hours: 6.5     # queue time for a person, median
